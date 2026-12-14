@@ -32,6 +32,14 @@
 
 [M] The word *evo* appeared at 112 of 120 outlets in 2022 and 105 of 112 in partial 2026. Its article share rose from 2.44% to 3.75%. [I] The construction was already widespread. These data offer no sequence of adoption or evidence that one newsroom learned it from another.
 
+## What if publishers kept the same share of articles?
+
+[M] Holding the 99 stable outlets at their 2022 weights, the rate moved from 5.46% to 7.11%. The three largest positive contributions together reach at least half the net increase. Counting only gains, it takes five outlets to reach half their sum. When each year ends on 29 November, it takes four and five respectively.
+
+[M] In 90.19% of groups with both national and regional outlets, the two sides had equal cue rates. Across all headlines, national outlets used a question mark more often (8.6% versus 4.5%), regional outlets a digit more often (20.0% versus 16.2%). Both had exclamation marks in about 9.0% of headlines.
+
+[Fixed weights](../../docs/tables/weights.csv) · [Contributions](../../docs/tables/weights-concentration.csv) · [Headline features](../../docs/tables/breakdown-geography.csv)
+
 ## How to review your headlines
 
 1. Choose a group that serves a similar audience and covers similar subjects.

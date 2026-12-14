@@ -2,11 +2,13 @@
 
 *Research review · Croatia and international evidence · 14 December 2026*
 
-[I] A food recall can make an alarming headline entirely warranted. A calm headline can still leave shoppers unable to identify the product in their cupboard. For a study of Croatian news, these cases point to different questions. How strongly does the headline describe the event? Which fact would help a reader act? Where does that fact appear in the article?
+[I] A pensioner scanning the news may want to know when a payment arrives, how much it will be or who qualifies. A headline can give a precise amount and still leave the most important question open. Which fact would help this reader decide whether the story concerns them?
 
 [I] This targeted review draws on original research, a data correction and Croatian institutional documents. The citations identify the authors of the evidence. The interpretations marked [I] explain how those findings bear on this study. None of the cited datasets, survey estimates or published labels enters the archive counts.
 
 ## What should count as sensationalism?
+
+[I] [Dor (2003)](https://cris.tau.ac.il/en/publications/on-newspaper-headlines-as-relevance-optimizers/) studied how one newspaper desk chose headlines. In his account, a good headline helps readers see why a story matters with little effort. What they already know shapes what they need to see. That suggests a test for a pension story. Can a reader tell from the headline whether the announced amount applies to them?
 
 [I] [Grabe, Zhou and Barnett](https://www.tandfonline.com/doi/abs/10.1207/s15506878jobem4504_6) distinguished the subject of a television story from the devices used to present it. The distinction travels well to headlines. The character of the event can explain strong language. A comparison of headlines attached to nearly identical bodies narrows the range of explanations, especially when both texts contain the fact at issue.
 
@@ -26,6 +28,8 @@
 
 ## When two publishers share the text
 
+[I] [Cagé, Hervé and Viaud (2020)](https://juliacage.com/wp-content/uploads/2020/07/Cage-Herve-Viaud-2020.pdf) traced the reuse of passages in French online news in 2013. They found extensive copying and a tendency for producers of original material to attract more readers. A Croatian article can reuse a few paragraphs and still fall below our 90% similarity threshold. Being in the unmatched group tells us little about the originality of the reporting.
+
 [I] [Nicholls](https://ijoc.org/index.php/ijoc/article/download/9904/2777) tested a way to detect text reuse through overlapping sequences of words. Agency copy, public statements, shared sources and incidental overlap each leave traces. For the present comparison, a matched pair means the underlying wording is close. Direction of transmission, permission to republish and who wrote the first headline all need independent evidence.
 
 [I] A particularly informative comparison comes from [Kuiken and colleagues](https://anneschuth.nl/assets/Effective-Headlines-of-Newspaper-Articles-in-a-Digital-Environment.pdf). The Dutch digital newsstand Blendle had both original and rewritten headlines and recorded clicks on newsletter versions. The researchers could identify which version came first. Several features were associated with higher click-through, yet those features alone predicted performance poorly. In a cross-publisher archive the direction is usually unknown. A defensible result is the share of shared stories on which publishers differ in a measured feature. Identical headlines belong in that denominator. Counting each story once also limits the effect of exceptionally wide distribution.
@@ -41,6 +45,10 @@
 [I] There is a reason to test understanding separately. In experiments by [Ecker and colleagues](https://pubmed.ncbi.nlm.nih.gov/25347407/), headlines highlighting secondary details affected readers’ memory and reasoning. For a Croatian follow-up, one could ask readers to identify the affected product, place or group from the headline and then ask again after they read the article. A change in accuracy on the second attempt would capture something an article archive alone cannot observe.
 
 ## Clicks, reactions and trust
+
+[I] How often does someone open a link before sharing it? [Sundar and colleagues (2025)](https://www.nature.com/articles/s41562-024-02067-4) report that about 75% of link shares in their 2017–2020 Facebook data had no recorded prior click by the person sharing. That person may have read the story elsewhere. The Croatian archive lacks click histories, so we cannot estimate the same percentage or infer clicks from shares.
+
+[I] [Mukherjee, Dutta and De Bruyn (2022)](https://pubmed.ncbi.nlm.nih.gov/35125556/) combined a dataset of 19,386 articles from 27 publishers with Twitter sharing data. Articles classified as clickbait received fewer shares on average. Our Croatian search detects specific expressions such as *evo*. A phrase can introduce an answer immediately, so the Twitter finding cannot predict how often a Croatian Facebook post containing it will be shared.
 
 [I] [Robertson and colleagues](https://www.nature.com/articles/s41562-023-01538-4) report higher click-through for more negative wording in Upworthy headline tests. [Aubin Le Quéré and Matias](https://www.nature.com/articles/s41598-024-81575-9.pdf) found that adding detail helped when the alternatives were unusually vague and could reduce clicks when they were already very concrete. These analyses draw on the same US archive. Treating them as independent replications across different markets would overstate the evidence.
 

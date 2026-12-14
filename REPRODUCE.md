@@ -58,9 +58,9 @@ round(100 * c(wording = g$wording_stories, cue = g$cue_stories) / g$stories, 2)
 
 ## Inputs
 
-**Samo za ovlaštene korisnike izvorne građe.** Naredba `Rscript run.R --analyse` pokreće izdvojenu obradu. Prije pokretanja postavite apsolutne putanje iz tablice. Radna mapa mora biti nova, a sve putanje izvan repozitorija. Radna mapa sadržavat će i izvorne tekstove, podatke o pojedinim izvorima i materijale za čitanje. Nemojte je objavljivati. U javnom izdanju provjereni su rad sa zbirnim tablicama i primjeri za provjeru koda. Prilagođeni postupak izdvajanja izvornih podataka ovdje nije ponovno pokrenut.
+**Samo za ovlaštene korisnike izvorne građe.** Naredba `Rscript run.R --analyse` pokreće izdvojenu obradu. Prije pokretanja postavite apsolutne putanje iz tablice. Radna mapa mora biti nova, a sve putanje izvan repozitorija. Radna mapa sadržavat će i izvorne tekstove, podatke o pojedinim izvorima i materijale za čitanje. Nemojte je objavljivati. U javnom izdanju provjereni su rad sa zbirnim tablicama i primjeri za provjeru koda. Za dopunu smo zasebno ponovili izdvajanje mrežnih članaka i provjerili svih 359 kontrolnih sažetaka. Cijeli postupak s društvenim mrežama i dopunom za 2021. nismo ponovno pokretali.
 
-**For authorised archive users only.** `Rscript run.R --analyse` starts a separate analysis. Set the absolute paths below first. Choose a new workspace and keep every path outside the repository. The workspace will contain full texts, individual source data and reading files. Keep it restricted. Verification of the public edition covered aggregate calculations and software fixtures. The adapted extraction pipeline has not been rerun on the licensed inputs.
+**For authorised archive users only.** `Rscript run.R --analyse` starts a separate analysis. Set the absolute paths below first. Choose a new workspace and keep every path outside the repository. The workspace will contain full texts, individual source data and reading files. Keep it restricted. Verification of the public edition covered aggregate calculations and software fixtures. For this update we separately re-extracted the web articles and matched all 359 batch hashes. The entire pipeline including social sources and the 2021 supplement was not rerun.
 
 | Variable | Sadržaj · Contents |
 |---|---|
@@ -82,3 +82,25 @@ Bez datoteke `SENS_TIES` kod za zapise s jednakim vremenom primjenjuje stalni re
 Without `SENS_TIES`, the code resolves ties by a deterministic content sort. This can change the selected records. A fresh run receives a distinct fingerprint that also covers the external mapping files.
 
 [Provjera redoslijeda / Tie sensitivity](docs/validation/tie-order.csv) · [Pokretanje / Driver](R/restricted.R) · [Izračun grafikona / Figure calculations](R/17_figures.R) · [Provjere / Checks](R/20_check.R)
+
+## Dopuna · Follow-up
+
+[Plan provjera · Amendment log](docs/research-plan/amendments.md) · [Metode](https://lusiki.github.io/Senzacionalizam/hr/methods.html) · [Methods](https://lusiki.github.io/Senzacionalizam/en/methods.html)
+
+Javni postupak ponovno računa raščlambu porasta iz objavljenih tablica, provjerava zbrojeve novih tablica i izrađuje deveti grafikon. Za promjenu udjela pojedinog portala, ponovno uparivanje i traženje izraza potrebni su izvorni zapisi. Oznaka HR-7bae13c276 označuje podlogu, a povijest izmjena u Gitu razlikuje izdanja izvještaja.
+
+The public checks recalculate the decompositions and reconcile the new form and matching tables. The ninth chart uses the same article snapshot. Git history identifies revisions to the reports. Recomputing publisher weights, identifying the openings and matching bodies require restricted records.
+
+| Pitanje · Question | R | Tablice · Tables |
+|---|---|---|
+| Gdje se vidi porast? · Where did the rise occur? | [21](R/21_breakdowns.R) · [23](R/23_chart.R) | [Annual split](docs/tables/breakdown-rates.csv) · [Contributions](docs/tables/breakdown-change.csv) · [Plot](docs/tables/F05.1.csv) |
+| Što mijenjaju udjeli portala? · What do outlet weights change? | [22](R/22_weights.R) | [Two calendar windows](docs/tables/weights.csv) · [Concentration](docs/tables/weights-concentration.csv) |
+| Koji izrazi? · Which forms? | [25](R/25_forms.R) · [27](R/27_summaries.R) | [Year](docs/tables/forms-year.csv) · [Topic](docs/tables/forms-topic.csv) · [Length](docs/tables/forms-length.csv) · [Scope](docs/tables/forms-scope.csv) |
+| Počeci naslova · Headline openings | [26](R/26_openings.R) · [28](R/28_bands.R) | [Selected changes](docs/tables/opening-shifts.csv) |
+| Niži prag · Lower threshold | [24](R/24_overlap.R) · [28](R/28_bands.R) | [Distinct articles](docs/tables/band-articles.csv) · [Pairs](docs/tables/band-pairs.csv) · [Audit](docs/tables/band-audit.csv) |
+| Iznosi · Money | [29](R/29_queue.R) | [Denominators](docs/tables/breakdown-detail.csv) · [Reading allocation](docs/tables/money-queue.csv) |
+| Facebook i agencija · Facebook and agency websites | [21](R/21_breakdowns.R) · [28](R/28_bands.R) | [Posts](docs/tables/breakdown-year.csv) · [Medians](docs/tables/breakdown-facebook.csv) · [Agency website matches](docs/tables/agency-pairs.csv) |
+
+Za punu dopunu postavite dodatno `SENS_EXTENSION=yes` prije naredbe `Rscript run.R --analyse`. Postupak stvara i radne datoteke koje se ne objavljuju. Za novu zbirku ponovno pregledajte odabir početaka naslova prije objave. Kod pri ponavljanju uspoređuje kontrolne sažetke s onima iz 16. koraka iste obrade i staje ako brojevi nisu spojivi. Za provjeru podudarnosti s izvornim izdanjem potrebna je i usporedba s izvornim sažecima, koju smo proveli za ovu dopunu. Za objavljene smo rezultate usporedno obrađivali skupine članaka, ponovno izdvojili mrežne članke te zadržali izvorne odluke o odabiru istodobnih zapisa i postojeće zbirne podatke s Facebooka. Pregledali smo kod za uzastopno izvođenje koraka, ali tim putem nismo ponovno proveli cijelu obradu.
+
+To run the extra analysis in the external workspace, set `SENS_EXTENSION=yes` before `Rscript run.R --analyse`. Steps 24–29 follow the original workflow. They require a reconciled corpus, monitoring lists and the original selection rules. The serial driver checks batch hashes against its own step 16 and stops on incompatible counts. Repeating that internal check alone cannot certify identity with the original release. For the published update we also checked the new hashes against the stored original batch hashes. A new archive requires a new review of the opening terms. Keep all intermediate files restricted. The released figures for the new analyses were obtained with parallel batch workers, a web-only re-extraction, the original tie decisions and the existing Facebook aggregates. The serial driver was checked at source level, without a second end-to-end rerun of the social feeds.

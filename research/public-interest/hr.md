@@ -2,7 +2,7 @@
 
 *Informacije od javnog interesa · HR-7bae13c276*
 
-[I] Upozorenje na nevrijeme korisno je već na prvi pogled ako čitatelj može prepoznati odnosi li se na njegov kraj. U vijesti o mirovinama presudno može biti tko ima pravo na isplatu. U arhivi možemo potražiti određenu vrstu podatka. Njegovu važnost treba procijeniti čitanjem.
+[I] Nakon što pročitate naslov o mirovinama, možda vas zanima koliko ćete novca dobiti. Prije nego što izostanak iznosa proglasimo propustom, valja provjeriti daje li članak jedan odgovor koji vrijedi za vas. Pravilo može prepoznati i prosječnu mirovinu, i prijedlog povećanja, i već isplaćen iznos.
 
 ## Od teme do podatka koji nedostaje
 
@@ -25,21 +25,39 @@
 
 ## Kad tražimo isti izraz
 
-[M] Usporedili smo naslove vrlo sličnih članaka u kojima smo u tekstu najprije pronašli isti izraz. Oba članka morala su pripasti istoj temi. Kod povlačenja proizvoda u 53 para izraz su ponovila oba naslova, u 43 samo jedan, a u 80 nijedan. Od 11 parova s jednakim pročišćenim tekstom razlikovala su se tri. Tako mali skupovi ne mogu biti osnova za nacionalnu procjenu.
+[M] U 7.798 izravnih parova vrlo sličnih tekstova o mirovinama prvi pronađeni izraz za iznos bio je isti u oba članka. U 6.874 para (88,15 %) nije ga ponovio nijedan naslov. U 514 parova (6,59 %) ponovio ga je jedan naslov, a u 410 oba. Isti članak može ući u više parova.
 
-[M] Kod vremena u 296 od 3.524 para izraz je ponovio samo jedan naslov. Kod mirovina to se dogodilo u 514 od 7.798 parova. Riječ je o izravnim parovima pa ista vijest objavljena na više portala može ući više puta.
+[M] Kod vremena u 296 od 3.524 para samo je jedan naslov ponovio izraz za mjesto. Kod povlačenja proizvoda u 53 para izraz su ponovila oba naslova, u 43 samo jedan, a u 80 nijedan. Od 11 parova s jednakim pročišćenim tekstom razlikovala su se tri. Tako mali skupovi ne mogu biti osnova za nacionalnu procjenu.
 
 [I] Dovoljan je drugi padež da provjera propusti mjesto koje naslov točno navodi. Na popisu nema mnogih općina, a *Jadran* može označavati klub. Pri čišćenju se može razdvojiti decimalni broj ili izgubiti znak valute. Vrsta proizvoda rijetko otkriva seriju. Isti niz riječi čini usporedbu strožom, a pitanje važnosti i značenja ostaje otvoreno.
 
-## Prati li poziv čitatelju manje podataka?
+## Tri pitanja o novcu
 
-[M] Među tekstovima o mirovinama u kojima smo pronašli iznos, iz naslova je takav izraz izostao u 85,07 % slučajeva uz upućivanje na nastavak i u 81,43 % ostalih slučajeva. Kod lokacije u tekstovima o vremenu udjeli su bili 82,58 % i 77,91 %, a kod vrste povučenog proizvoda 56,13 % i 47,16 %.
+[M] **Spominje li se iznos u članku?** Među tekstovima o mirovinama iznos smo pronašli u 61,69 % članaka čiji naslov upućuje na nastavak i u 36,33 % ostalih članaka. Kad se iznos spominje samo u tekstu, u prvoj skupini do njega dolazimo ranije. Medijan je 87. riječ, a u drugoj skupini 120. riječ.
+
+[M] **Ako u tekstu ima iznosa, ima li ga i u naslovu?** Među tim člancima o mirovinama iznos smo pronašli u 14,93 % naslova koji upućuju na nastavak i u 18,57 % ostalih. Kad objedinimo mirovine, rad te poreze i naknade, udjeli su 13,34 % i 19,00 %. Računamo bilo koji iznos koji odgovara pravilu.
+
+[M] **Koliko bi izostanaka iznosa promaklo kad bismo tražili samo pozive čitatelju?** U tim trima skupinama našli smo 86.556 članaka s iznosom samo u tekstu. Čak 75.688 naslova (87,44 %) nije upućivalo na nastavak. Po skupinama taj se udio kretao od 85,06 % do 88,67 %.
+
+[M] Kod mjesta se smjer razlike mijenja. Među člancima s mjestom u tekstu, mjesto u naslovu nalazimo češće uz upućivanje na nastavak nego bez njega u vijestima o javnoj sigurnosti (29,19 % prema 26,89 %), prometu (25,70 % prema 24,20 %) i zabavi (21,68 % prema 20,81 %). Kod vremena vrijedi obratno, 17,42 % prema 22,09 %.
+
+[Nazivnici i udjeli](../../docs/tables/breakdown-detail.csv) · [Isti izraz u oba članka](../../docs/tables/breakdown-pairs.csv)
+
+## Zašto vijesti o povlačenju proizvoda treba provjeriti
+
+![Udio naslova koji upućuju na nastavak prema odabranim temama](../../docs/figures/F03.1-hr.png)
+
+[M] Pravilo za povlačenje proizvoda izdvojilo je 5.569 članaka. Naziv proizvoda s popisa pronašli smo u 22,89 % tih tekstova. Od 899 naslova koji upućuju na nastavak, njih 684 sadržavala su *provjerite* ili *pogledajte*. Udio naslova koji upućuju na nastavak iznosio je 15,42 % u 2022. i 14,76 % u dostupnom dijelu 2026.
+
+[I] Izraz *povlači se* može se odnositi na osobu koja napušta dužnost ili na vojsku. Popis proizvoda može propustiti stvarne opozive. Poziv da čitatelj provjeri proizvod može biti upravo ona uputa koja mu treba. Grafikon uspoređuje rezultate pretrage riječi. O mogućoj šteti ne možemo suditi iz njihova poretka.
+
+[Provjere tema](../../docs/tables/breakdown-topic.csv) · [Izrazi po temama i godinama](../../docs/tables/forms-topic.csv)
 
 [I] Dobar je protuprimjer naslov koji imenuje područje i poziva čitatelja da provjeri detaljnu kartu. Poziv ostaje zabilježen i kad je čitatelj već doznao mjesto. Na obrascu treba ostaviti prostor za oba odgovora.
 
 ## Što smo otkrili čitanjem
 
-[I] U provjeri uz pomoć umjetne inteligencije pročitano je 12 izdvojenih naslova i pripadajućih pročišćenih tekstova u cijelosti. Sedam ih je donosilo prognozu, jedan se osvrtao na protekle vremenske prilike, a četiri su se uglavnom bavila nečim drugim. U svih osam tekstova o vremenu našao se zemljopisni podatak koji u naslovu nije bilo. Usputan spomen snijega, ime priredbe ili mjesto u potpisu može zavarati računalno pravilo.
+[I] U provjeri uz pomoć umjetne inteligencije pročitano je 12 izdvojenih naslova i pripadajućih pročišćenih tekstova u cijelosti. Sedam ih je donosilo prognozu, jedan se osvrtao na protekle vremenske prilike, a četiri su se uglavnom bavila nečim drugim. U svih osam tekstova o vremenu našao se zemljopisni podatak kojeg u naslovu nije bilo. Usputan spomen snijega, ime priredbe ili mjesto u potpisu može zavarati računalno pravilo.
 
 [I] Namjerno smo odabrali zimske slučajeve u kojima je izgledalo da podatak nedostaje. Takva provjera ne daje opću stopu točnosti. Prije zaključka o šteti neovisni čitatelji trebaju procijeniti temu, važnost i točan podatak koji nedostaje.
 

@@ -60,4 +60,34 @@ The original selection and cleaning rules for the preliminary comparison were un
 
 [I] No independent human labels, error rates, reader outcomes or publisher analytics are available. The [annotation guide](../annotation/en.md) and [reader experiment](../experiment/en.md) describe future work. The rates in this edition are exact for the recorded rules and inputs, subject to capture and classification errors. Sensitivity checks describe alternative decisions. They cannot correct unobserved coverage.
 
-The [study version](../../docs/validation/version.yml) identifies the underlying analysis. This edition includes aggregate tables and code to check results. Repeating the extraction requires separate access to the archive and source lists. Original texts and individual outlet and page results are excluded.
+The [study version](../../docs/validation/version.yml) identifies the underlying analysis. This edition includes aggregate tables and code to check results. Repeating the extraction requires separate access to the archive and source lists. Original texts and individual outlet and page results are excluded. The agency website comparison includes rounded coverage for one unnamed agency.
+
+## Follow-up analysis after reader feedback
+
+[M] We specified the extensions in the [amendment log](../../docs/research-plan/amendments.md) after seeing proposed calculations. Re-extraction of the daily web data reproduced all 359 batch hashes of the retained articles. The original snapshot stays fixed. The Facebook follow-up reuses the released counts. The additional checks are exploratory.
+
+### How we divide up the change
+
+For each group, multiply its rate change by its average share of articles in 2022 and partial 2026. This is the change within that group. Multiply its change in article share by its mean endpoint rate to obtain the composition term. Adding the two terms across groups gives the total change in percentage points, before rounding. The net contribution includes both terms. Dividing by the total rise gives its share of the change. Use one partition at a time. Length, topic and matching explain the same total from different angles.
+
+The first eight topic rules cover withdrawals, pensions, taxes or benefits, work, weather, traffic, health and public safety. The remaining categories cover politics, entertainment, sport and everything else. The twelve-group composition term accounts for 0.06 points. The coarser split into public-interest screens and all other screens has its own composition term.
+
+Weighting uses a separate population of 99 outlets. Within each calendar window, we fixed each outlet’s share at its 2022 value. We sorted the resulting positive contributions from largest to smallest and counted how many reached half the net increase after declines, then half the sum of gains alone. The calendar check includes 29 November in every year. Changes in capture and article mix within an outlet remain possible.
+
+[Rate components](../../docs/tables/breakdown-change.csv) · [Outlet weights](../../docs/tables/weights.csv) · [Concentration](../../docs/tables/weights-concentration.csv)
+
+### Words, overlap and earlier versions
+
+The *evo* split requires an adjacent word from a specified question list after normalisation. The noun rule uses the original demonstrative and noun stems. The remaining forms preserve the original union. Family counts can overlap. We counted first words and two-word starts across all articles in each endpoint year. A start needed 500 occurrences at ten or more outlets in each year. We excluded digits, names and identifying fragments and published a selection of common gains and losses. Tags such as *foto* remain visible. This search is sensitive to topic and formatting changes.
+
+[M] We searched the full window down to 60% similarity. Fast and exhaustive searches agreed on 269 links in a targeted 126-article test, including 167 below 90%. Pair years follow the earlier article. Counting both headlines of every pair gives repeated articles more weight. For pairs from 60% up to but excluding 90%, this gives 3.92%, 4.63%, 5.14%, 4.79% and 4.87% from 2022 through partial 2026. Article rates count each article once per category in its own year. In the table, *intermediate_any* counts distinct articles with any link from 60% up to but excluding 90%. It can overlap *close*. For disjoint rows use *intermediate_only*, *close* and *below_or_none*. The last includes articles with no candidate.
+
+[M] We observed articles on the agency website. We have no record of what subscribers received. The separate agency check used the same eligibility and URL rules. Coverage ranged from roughly 6,000 items in 2023 to 73,000 in 2025. We rounded annual counts to thousands and days to tens. For each eligible outlet article we took its closest agency match at 90% or more with a strictly earlier archive timestamp within two calendar days. Ties favour the latest earlier timestamp, then the row key. An agency story can serve several outlet articles. Uneven coverage limits comparison across periods.
+
+[Search check](../../docs/tables/band-audit.csv) · [Overlap bands](../../docs/tables/band-articles.csv) · [Earlier agency website versions](../../docs/tables/agency-pairs.csv) · [Coverage](../../docs/tables/agency-coverage.csv) · [Openings](../../docs/tables/opening-shifts.csv)
+
+### Extra reading and platform checks
+
+[M] We reserved 20 articles per topic and year for a separate 200-item exercise on pensions and taxes or benefits. We excluded all articles with a cross-outlet match at 85% or more among the 120 non-agency groups and every outlet-day represented in the existing 4,000-item sample. The extra set has no independent ratings. Its [allocation](../../docs/tables/money-queue.csv) cannot estimate how often readers lack a useful fact.
+
+For the linked posts, we divided the number with a post cue but no headline cue by the number with no headline cue. The full headline had to appear within the recorded opening. Counting [median comparisons](../../docs/tables/breakdown-facebook.csv) gives every eligible page-month-topic combination equal weight. The reported means give greater weight to combinations with more cue cases. Neither measure observes clicks.

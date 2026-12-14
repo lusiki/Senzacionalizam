@@ -50,4 +50,9 @@ for (script in c("02_web", "03_pairs", "04_pilot", "05_features", "06_social",
                  "12_response", "13_reading", "14_anywhere")) step(script)
 step("12_response", "any")
 for (script in c("15_sensitivity", "16_version", "18_integrity", "19_ties")) step(script)
+# Optional follow-up. Run only on a reconciled workspace. The script for the
+# 60% comparison can also be divided into workers using start and stride.
+if (identical(Sys.getenv("SENS_EXTENSION"), "yes")) {
+  for (script in c("24_overlap", "25_forms", "26_openings", "27_summaries", "28_bands", "29_queue")) step(script)
+}
 message("Restricted run complete. All workspace files require separate review.")

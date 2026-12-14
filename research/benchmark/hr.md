@@ -32,6 +32,14 @@
 
 [M] Riječ *evo* zabilježili smo na 112 od 120 portala 2022. te na 105 od 112 u dostupnom dijelu 2026. Njezin je udio među člancima porastao s 2,44 % na 3,75 %. [I] Izraz je već bio široko rasprostranjen. Iz tih brojeva ne možemo zaključiti tko ga je od koga preuzeo.
 
+## Što ako portali zadrže isti udio članaka?
+
+[M] Uz udjele iz 2022. na 99 stalnih portala stopa je od 5,46 % došla do 7,11 %. Tri najveća pozitivna doprinosa zajedno dosežu barem polovicu neto porasta. Ako računamo samo pozitivne doprinose, za polovicu njihova zbroja potrebno je pet portala. Kad svaku godinu zaključimo s 29. studenoga, potrebna su četiri odnosno pet portala.
+
+[M] U 90,19 % skupova u kojima su bili zastupljeni i nacionalni i regionalni portali udjeli naslova koji upućuju na nastavak bili su jednaki. Među svim naslovima nacionalni portali češće su rabili upitnik (8,6 % prema 4,5 %), a regionalni znamenku (20,0 % prema 16,2 %). Udio naslova s uskličnikom bio je oko 9,0 % u obje skupine.
+
+[Stalni udjeli](../../docs/tables/weights.csv) · [Doprinosi](../../docs/tables/weights-concentration.csv) · [Obilježja naslova](../../docs/tables/breakdown-geography.csv)
+
 ## Kako provjeriti vlastite naslove
 
 1. Odaberite skupinu portala koja se po sadržaju i publici može usporediti s vašim portalom.

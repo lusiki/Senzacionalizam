@@ -60,4 +60,34 @@ Izvorna pravila odabira domena i obrade teksta iz ranije provjere nisu dostupna.
 
 [I] Nemamo neovisne ljudske ocjene, stope pogrešaka, rezultate čitateljskog pokusa ni internu analitiku nakladnika. [Upute za označavanje](../annotation/hr.md) i [nacrt pokusa](../experiment/hr.md) opisuju budući rad. Udjeli u ovom izdanju vrijede za zabilježena pravila i ulazne podatke, uz moguće pogreške mjerenja i prikupljanja. Provjere osjetljivosti pokazuju učinak drukčijih odluka. Ne mogu nadoknaditi nepoznate praznine u obuhvatu.
 
-Uz [oznaku istraživanja](../../docs/validation/version.yml) objavljujemo zbirne tablice te kod za provjeru rezultata. Za ponavljanje obrade od početka potreban je zaseban pristup arhivi i popisima izvora. Izvorni tekstovi i rezultati za pojedine portale i stranice ostaju izvan javnog izdanja.
+Uz [oznaku istraživanja](../../docs/validation/version.yml) objavljujemo zbirne tablice te kod za provjeru rezultata. Za ponavljanje obrade od početka potreban je zaseban pristup arhivi i popisima izvora. Izvorni tekstovi i rezultati za pojedine portale i stranice ostaju izvan javnog izdanja. Za jednu neimenovanu agenciju objavljujemo zaokružen obuhvat i zbirne usporedbe.
+
+## Dopuna nakon čitateljskih primjedbi
+
+[M] Nove smo postupke zapisali u [dopune plana](../../docs/research-plan/amendments.md) nakon što smo vidjeli predložene izračune. Ponovno smo izdvojili mrežne članke iz dnevnih datoteka. Svih 359 kontrolnih sažetaka zadržanih članaka podudara se s izvornima. Zadržavamo izvornu inačicu zbirke. Za dopunu o Facebooku koristimo objavljene brojeve. Nove provjere služe istraživanju mogućih objašnjenja.
+
+### Kako rastavljamo porast
+
+Promjenu udjela naslova s izrazom u pojedinoj skupini množimo prosječnom zastupljenošću skupine u 2022. i dostupnom dijelu 2026. Tako dobivamo doprinos promjene unutar skupine. Promjenu njezine zastupljenosti množimo prosječnim udjelom naslova s izrazom na početku i na kraju razdoblja. Tako dobivamo doprinos promjene sastava. Zbroj obaju doprinosa za sve skupine daje ukupan porast u postotnim bodovima prije zaokruživanja. Neto doprinos uključuje oba dijela. Podijelimo li ga ukupnim porastom, dobivamo njegov udio u porastu. Svaku podjelu računamo zasebno. Duljina, tema i sličnost teksta različiti su pogledi na isti porast.
+
+Prvih osam pravila obuhvaća povlačenje proizvoda, mirovine, poreze i naknade, rad, vrijeme, promet, zdravlje i javnu sigurnost. Ostale skupine čine politika, zabava, sport i nerazvrstani članci. Na promjenu sastava prema dvanaest tema otpada 0,06 bodova. Šira podjela na teme od javnog interesa i ostale teme ima zaseban izračun promjene sastava.
+
+Za usporedbu portala izdvajamo 99 stalnih portala. U svakom kalendarskom razdoblju zadržavamo udio članaka svakog portala iz 2022. Pozitivne doprinose poredali smo od najvećeg prema najmanjem. Brojimo koliko ih treba za polovicu neto porasta kad uračunamo i padove te koliko za polovicu zbroja samih porasta. U provjeri s jednakim datumima svaka godina uključuje 29. studenoga. Obuhvat i izbor članaka mogu se promijeniti i unutar istog portala.
+
+[Raščlamba porasta](../../docs/tables/breakdown-change.csv) · [Udjeli portala](../../docs/tables/weights.csv) · [Doprinosi](../../docs/tables/weights-concentration.csv)
+
+### Riječi, sličnost i ranije inačice
+
+Nakon čišćenja provjeravamo slijedi li odmah iza *evo* riječ s popisa upitnih riječi. Za pokaznu zamjenicu uz imenicu zadržavamo izvorni popis zamjenica i osnova imenica. Ostali oblici dopunjuju skup tako da zajedno pokrivaju izvorno pravilo. Isti naslov može sadržavati više oblika. Prvu riječ i prve dvije riječi brojimo među svim naslovima u početnoj i završnoj godini. U svakoj tražimo barem 500 pojavljivanja na deset ili više portala. Izostavili smo znamenke, imena i prepoznatljive ulomke. Objavljujemo odabrane česte početke kojima udio raste ili pada. Zadržali smo oznake poput *foto*. Na rezultat mogu utjecati i teme i način zapisa.
+
+[M] U cijelom smo razdoblju potražili parove sa sličnošću od barem 60 %. Na ciljano odabranih 126 članaka ubrzana pretraga i provjera svih parova dale su istih 269 veza, od čega 167 ispod 90 %. Par pripada godini ranijeg članka. Kad brojimo oba naslova svakog para, članci koji se ponavljaju dobivaju veću težinu. U parovima sa sličnošću od 60 % do manje od 90 % tako dobivamo 3,92 %, 4,63 %, 5,14 %, 4,79 % i 4,87 % od 2022. do dostupnog dijela 2026. Kod udjela među člancima svaki članak brojimo jedanput po skupini u njegovoj godini. Redak *intermediate_any* obuhvaća svaki članak s barem jednim parom sličnim 60 % ili više, ali manje od 90 %. Može se preklapati s retkom *close*. Za skupine bez preklapanja uzmite retke *intermediate_only*, *close* i *below_or_none*. Posljednji obuhvaća i članke bez mogućeg para.
+
+[M] Promatrali smo tekstove s mrežnih stranica agencije. Nemamo uvid u to što su pretplatnici primili. U zasebnoj provjeri agencijskih vijesti zadržali smo ista pravila odabira i obrade adresa. Obuhvat se kretao od približno 6.000 članaka 2023. do 73.000 članaka 2025. Broj članaka zaokružili smo na tisuće, a broj dana na desetice. Za svaki članak portala uzeli smo najsličniji agencijski tekst s podudarnošću od barem 90 % i strogo ranijom vremenskom oznakom u arhivi unutar dva kalendarska dana. Ako je sličnost jednaka, biramo najkasniji raniji zapis, zatim po ključu retka. Ista agencijska vijest može imati par na više portala. Neujednačen obuhvat ograničava usporedbe razdoblja.
+
+[Provjera pretrage](../../docs/tables/band-audit.csv) · [Pragovi](../../docs/tables/band-articles.csv) · [Ranije agencijske inačice](../../docs/tables/agency-pairs.csv) · [Obuhvat](../../docs/tables/agency-coverage.csv) · [Počeci naslova](../../docs/tables/opening-shifts.csv)
+
+### Dodatna provjera čitanjem i usporedba s Facebookom
+
+[M] Za zasebnu vježbu o mirovinama te porezima i naknadama izdvojili smo po 20 članaka po temi i godini, ukupno 200. Isključili smo članke s barem jednim parom na pragu od 85 % ili više među 120 skupina portala bez agencije te sve članke s istog portala i dana kao bilo koji članak u postojećem uzorku od 4.000 članaka. Neovisnih ocjena još nema. Iz [raspodjele](../../docs/tables/money-queue.csv) ne možemo procijeniti koliko često čitatelju nedostaje koristan podatak.
+
+Među povezanim objavama broj onih s izrazom samo u objavi dijelimo brojem objava bez izraza u naslovu članka. Cijeli naslov mora biti u početnom dijelu objave. Pri [usporedbi medijana](../../docs/tables/breakdown-facebook.csv) svaka usporediva kombinacija stranice, mjeseca i teme ima jednaku težinu. Kod prosjeka veću težinu imaju skupine s više naslova s izrazom. Nijedan od tih postupaka ne mjeri klikove.

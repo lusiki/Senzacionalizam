@@ -22,13 +22,14 @@
 <img class="papers" src="assets/papers.svg" alt=""></div></div></header>
 <main id="main"><section class="wrap" id="findings">
 <div class="kicker">01 &nbsp; / &nbsp; Nalazi</div>
-<h2>Što se mijenja u naslovu?</h2>
-<p class="intro"><span class="tag">[M]</span> Pregledali smo 7.727.248 članaka sa 120 portala i skupina domena. Članke s različitih portala povezali smo ako su objavljeni u razmaku do dva kalendarska dana i ako je sličnost tekstova bila barem 90&nbsp;%. Tako smo dobili 296.200 skupova.</p>
+<h2>Gdje su takvi naslovi postali češći?</h2>
+<p class="intro"><span class="tag">[M]</span> U 7.727.248 članaka sa 120 portala i skupina domena tražili smo izraze poput <i>evo</i> i <i>pogledajte</i>. Od 2022. do dostupnog dijela 2026. udio naslova s barem jednim takvim izrazom porastao je s 5,37&nbsp;% na 7,48&nbsp;%. Razdvojili smo članke prema tome jesmo li u razmaku do dva kalendarska dana na drugom portalu našli tekst sličan barem 90&nbsp;%.</p>
 <div class="stats">
-<div><strong>83,77 %</strong><p>U 248.112 skupova naslovi su se razlikovali po riječima.</p></div>
-<div><strong>8,02 %</strong><p>U 23.752 skupa neki su naslovi sadržavali izraz poput »evo« ili »pogledajte«, a drugi nisu.</p></div></div>
-<p class="intro"><span class="tag">[I]</span> Promjena riječi mnogo je češća od promjene u upućivanju na nastavak. Iz tih udjela ne možemo zaključiti koliko je naslova senzacionalističko ni zašto je uredništvo odabralo određene riječi.</p>
-<div class="links"><a href="tables/similarity.csv">Usporedba pragova · CSV ↓</a><a href="hr/methods.html">Kako smo povezali članke ↗</a></div>
+<div><p>Bez bliskog para</p><strong>5,68 → 7,94 %</strong></div>
+<div><p>S bliskim parom</p><strong>3,78 → 4,01 %</strong></div></div>
+<p class="intro"><span class="tag">[M]</span> Porast udjela u prvoj skupini objašnjava 1,94 od ukupno 2,11 postotnih bodova. Drugo je pitanje koliko se razlikuju naslovi uz vrlo sličan tekst. U 83,77&nbsp;% od 296.200 skupova razlikovale su se riječi. U 8,02&nbsp;% skupova samo su neki naslovi sadržavali izraz koji upućuje na nastavak.</p>
+<p class="intro caution"><span class="tag">[I]</span> I prerađena vijest može ostati bez para. Sam izraz ne otkriva koliko je naslova senzacionalističko.</p>
+<div class="links"><a href="#figures">Usporedite godine ↓</a><a href="tables/breakdown-change.csv">Raščlamba porasta · CSV ↓</a><a href="hr/methods.html">Kako smo povezali članke ↗</a></div>
 <p class="period">1. siječnja 2022. – 29. studenoga 2026. &nbsp; · &nbsp; Podaci za 2026. obuhvaćaju dio godine.</p></section>
 <div class="band"><section class="wrap" id="reports"><div class="kicker">02 &nbsp; / &nbsp; Izvještaji</div>
 <h2>Izvještaji i prilozi</h2>
@@ -37,7 +38,7 @@
         <p>Ista vijest, drugi naslov</p></div><div class="formats">
         <a href="hr/reports.html" aria-label="Istraživački izvještaj · HTML">HTML <span>↗</span></a>
         <a href="hr/reports.pdf" aria-label="Istraživački izvještaj · PDF">PDF <span>↓</span></a></div></li><li><span class="num">02</span><div><h3><a href="hr/executive.html">Sažetak na jednoj stranici</a></h3>
-        <p>Drugi naslov nije nužno dramatičniji</p></div><div class="formats">
+        <p>Gdje su takvi naslovi postali češći?</p></div><div class="formats">
         <a href="hr/executive.html" aria-label="Sažetak na jednoj stranici · HTML">HTML <span>↗</span></a>
         <a href="hr/executive.pdf" aria-label="Sažetak na jednoj stranici · PDF">PDF <span>↓</span></a></div></li><li><span class="num">03</span><div><h3><a href="hr/public-interest.html">Vijesti od javnog interesa</a></h3>
         <p>Koji podatak čitatelju pomaže odlučiti?</p></div><div class="formats">
@@ -64,8 +65,8 @@
 <section class="wrap" id="figures"><div class="kicker">03 &nbsp; / &nbsp; Grafikoni</div>
 <div class="explore"><div><h2>Pogled u podatke</h2>
 <label for="choose">Odaberite grafikon</label>
-<select id="choose"><option value="F01.1" >F01.1 · Kretanje po mjesecima</option><option value="F01.2" >F01.2 · Obilježja naslova</option><option value="F02.1" selected>F02.1 · Razlike u naslovima</option><option value="F02.2" >F02.2 · Prag sličnosti</option><option value="F03.1" >F03.1 · Razlike među temama</option><option value="F03.2" >F03.2 · Mjesto podatka u tekstu</option><option value="F04.1" >F04.1 · Skupine portala</option><option value="F04.2" >F04.2 · Dijeljenja na Facebooku</option></select>
-<p>Uz svaki grafikon možete preuzeti tablicu iz koje je nastao. U mjesečnom nizu označene su i promjene u prikupljanju podataka.</p>
+<select id="choose"><option value="F01.1" >F01.1 · Kretanje po mjesecima</option><option value="F01.2" >F01.2 · Obilježja naslova</option><option value="F02.1" >F02.1 · Razlike u naslovima</option><option value="F02.2" >F02.2 · Prag sličnosti</option><option value="F03.1" >F03.1 · Razlike među temama</option><option value="F03.2" >F03.2 · Mjesto podatka u tekstu</option><option value="F04.1" >F04.1 · Skupine portala</option><option value="F04.2" >F04.2 · Dijeljenja na Facebooku</option><option value="F05.1" selected>F05.1 · Članci s parom i bez njega</option></select>
+<p>Uz svaki grafikon možete preuzeti tablicu iz koje je nastao. U vremenskim nizovima označene su i promjene u prikupljanju podataka.</p>
 <div class="links"><a href="https://github.com/lusiki/Senzacionalizam/tree/main/docs/tables">Sve tablice ↗</a>
 <a href="validation/diary.csv">Dnevnik prikupljanja ↓</a></div></div>
 <div aria-live="polite"><figure id="fig-F01.1" hidden>
@@ -78,7 +79,7 @@
         <figcaption><span class="tag">[M] F01.2</span> Stupci pokazuju udjele naslova s pojedinim obilježjem. Upućivanje na nastavak i upitnik pojavljuju se gotovo jednako često.</figcaption>
         <div class="links"><a href="tables/F01.2.csv">Podaci · CSV ↓</a>
         <a href="figures/F01.2-hr.svg">Puna veličina · SVG ↗</a>
-        <span>HR-7bae13c276</span></div></figure><figure id="fig-F02.1" >
+        <span>HR-7bae13c276</span></div></figure><figure id="fig-F02.1" hidden>
         <a href="figures/F02.1-hr.svg"><img alt="Razlike u naslovima · F02.1" src="figures/F02.1-hr.png" loading="lazy"></a>
         <figcaption><span class="tag">[M] F02.1</span> Svaki skup s barem jednom razlikom u obilježju broji se jedanput. Razlike u riječima bile su češće od razlika u uporabi emocionalno obojenih riječi.</figcaption>
         <div class="links"><a href="tables/F02.1.csv">Podaci · CSV ↓</a>
@@ -108,6 +109,11 @@
         <figcaption><span class="tag">[M] F04.2</span> Prosjeci uzimaju u obzir stranicu, mjesec i temu, uz dva načina povezivanja. Skupina s izrazom ima više dijeljenja samo uz podudaranje na početku.</figcaption>
         <div class="links"><a href="tables/F04.2.csv">Podaci · CSV ↓</a>
         <a href="figures/F04.2-hr.svg">Puna veličina · SVG ↗</a>
+        <span>HR-7bae13c276</span></div></figure><figure id="fig-F05.1" >
+        <a href="figures/F05.1-hr.svg"><img alt="Članci s parom i bez njega · F05.1" src="figures/F05.1-hr.png" loading="lazy"></a>
+        <figcaption><span class="tag">[M] F05.1</span> Crte prikazuju godišnje udjele naslova koji upućuju na nastavak. Udio je više porastao među člancima bez bliskog para na drugom portalu.</figcaption>
+        <div class="links"><a href="tables/F05.1.csv">Podaci · CSV ↓</a>
+        <a href="figures/F05.1-hr.svg">Puna veličina · SVG ↗</a>
         <span>HR-7bae13c276</span></div></figure></div></div></section>
 </main><footer><div class="wrap"><div class="kicker">Senzacionalizam &nbsp; / &nbsp; HR-7bae13c276</div>
 <p>Neovisno istraživanje hrvatskih digitalnih medija. [M] označava mjerenje, a [I] tumačenje. Javno izdanje sadržava zbirne podatke. Za izvornu obradu potreban je zaseban pristup arhivi.</p>

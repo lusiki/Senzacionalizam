@@ -88,11 +88,11 @@ with sync_playwright() as pw:
         assert not b.evaluate("Array.from(document.fonts).some(f=>f.status==='error')")
         paths={a.get_attribute("href") for a in b.locator("#reports a").all()}
         assert paths=={p.relative_to(site).as_posix() for p in (site/lang).iterdir() if p.suffix in (".pdf",".html")}
-        assert b.locator("#choose option").count()==8
+        assert b.locator("#choose option").count()==9
         for w in [320,390,768,820,1280,1600]:
             b.set_viewport_size({"width":w,"height":864})
             assert b.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(lang,w)
-        for i in range(8):
+        for i in range(9):
             b.locator("#choose").select_option(index=i)
             image=b.locator("figure:visible img")
             image.scroll_into_view_if_needed()

@@ -2,7 +2,7 @@
 
 *Public-interest information · HR-7bae13c276*
 
-[I] A weather alert is immediately useful if readers can locate themselves inside or outside the affected area. The relevant detail in a pension story might instead be eligibility. The archive lets us check the presence of candidate information. Deciding which detail matters requires a reader.
+[I] A pension headline may leave you asking how much you will receive. Before calling that omission a problem, check whether the article offers a single amount that applies to you. A national average, a proposed increase and a payment already made could all trigger the same search.
 
 ## From topic words to a missing detail
 
@@ -25,17 +25,35 @@
 
 ## A more demanding comparison
 
-[M] We compared titles of closely matching articles whose bodies contain the same first matching expression. Within each pair, the two article screens must also agree on the topic. In the recall screen, both headlines repeated the expression in 53 pairs, one did in 43 and neither did in 80. Of the 11 pairs with identical normalised bodies, three differed. Such small groups cannot carry a national estimate.
+[M] In 7,798 direct pairs of pension articles with closely matching text and the same first monetary expression, neither headline repeated it in 6,874 pairs (88.15%). One did in 514 pairs (6.59%) and both did in 410. One widely distributed article can enter several pairs.
 
-[M] In the weather screen only one headline repeated the expression in 296 of 3,524 pairs. For pensions the count was 514 of 7,798. These are direct pairs. A widely republished text can contribute several.
+[M] For weather, one headline repeated the location in 296 of 3,524 pairs. For the withdrawal screen, 53 pairs repeated the expression in both headlines, 43 in one and 80 in neither. Among 11 pairs of identical cleaned texts, three differed. Such small groups cannot carry a national estimate.
 
 [I] Croatian inflection can conceal a correct place reference. The list omits many municipalities, and *Jadran* can refer to a club. Normalisation can split decimals and remove a currency symbol. A product category seldom identifies a specific batch. The common string strengthens the comparison while leaving relevance and meaning open.
 
-## Does the invitation coincide with less detail?
+## Three questions about money
 
-[M] Among pension articles with a money match, 85.07% of cue titles and 81.43% of other titles lacked that kind of expression. The corresponding figures were 82.58% and 77.91% for weather locations, and 56.13% and 47.16% for product categories in the withdrawal screen.
+[M] **Does the article mention money?** In pension stories, the body contained a monetary expression in 61.69% of articles with a forward-reference cue in the headline and 36.33% without. When only the body contained an amount, the first one appeared sooner with a cue, at median word 87 versus 120.
 
-[I] A useful counterexample is a headline that names the region and invites readers to check a detailed map. The invitation is a cue even when the location is supplied. Allow both judgements in the review form.
+[M] **If the body mentions money, does the headline?** In those pension articles, 14.93% of cue headlines and 18.57% of others mentioned an amount. Pooling pensions, work and taxes or benefits gives 13.34% and 19.00%. This test accepts any amount of the specified kind.
+
+[M] **How many omissions would a search for cues miss?** Of 86,556 articles across those three screens with money in the body alone, 75,688 (87.44%) had no cue. In the individual screens the proportion ranged from 85.06% to 88.67%.
+
+[M] For place names, the direction varied. Among articles with a place match in the body, titles with and without a cue mentioned a place in 29.19% versus 26.89% of safety coverage, 25.70% versus 24.20% of traffic coverage and 21.68% versus 20.81% of entertainment coverage. Weather went the other way at 17.42% versus 22.09%.
+
+[Denominators and rates](../../docs/tables/breakdown-detail.csv) · [Same expression in both articles](../../docs/tables/breakdown-pairs.csv)
+
+## Why the withdrawal screen needs care
+
+![Forward-reference cues in selected topic screens](../../docs/figures/F03.1-en.png)
+
+[M] The withdrawal rule selected 5,569 articles. Only 22.89% included a listed product word in the body. Of 899 cue headlines, 684 used *provjerite* or *pogledajte*. The cue rate was 15.42% in 2022 and 14.76% in the available part of 2026.
+
+[I] The expression *povlači se* can refer to a person stepping down or troops withdrawing. The product list also misses genuine recalls. An invitation to check a product can be the useful action itself. The chart compares word searches, with no ranking of harm.
+
+[Topic checks](../../docs/tables/breakdown-topic.csv) · [Wording by topic and year](../../docs/tables/forms-topic.csv)
+
+[I] The same caution applies to a headline that names a region and invites readers to check a detailed map. The invitation and the place can both be present. Record them separately.
 
 ## What went wrong in a reading check
 

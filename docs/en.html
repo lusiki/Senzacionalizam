@@ -22,13 +22,14 @@
 <img class="papers" src="assets/papers.svg" alt=""></div></div></header>
 <main id="main"><section class="wrap" id="findings">
 <div class="kicker">01 &nbsp; / &nbsp; Findings</div>
-<h2>What changes in the headline?</h2>
-<p class="intro"><span class="tag">[M]</span> We examined 7,727,248 articles from 120 outlet groups. We linked articles from different outlets published within two calendar days of each other when their full texts were at least 90% similar. Those links formed 296,200 groups.</p>
+<h2>Where did these headlines become more common?</h2>
+<p class="intro"><span class="tag">[M]</span> We looked for expressions such as <i>evo</i> and <i>pogledajte</i> in the headlines of 7,727,248 articles from 120 outlet groups. The share of headlines with at least one such expression rose from 5.37% in 2022 to 7.48% in partial 2026. We checked whether each article had a match at another outlet within two calendar days, using a minimum full-text similarity of 90%.</p>
 <div class="stats">
-<div><strong>83.77%</strong><p>In 248,112 groups, headlines differed in wording.</p></div>
-<div><strong>8.02%</strong><p>In 23,752 groups, some headlines used a forward reference such as <i>evo</i> or <i>pogledajte</i> and others did not.</p></div></div>
-<p class="intro"><span class="tag">[I]</span> Wording varied far more often than the use of forward references. Neither percentage tells us how many headlines were sensationalist or why editors chose particular words.</p>
-<div class="links"><a href="tables/similarity.csv">Compare thresholds · CSV ↓</a><a href="en/methods.html">How we matched articles ↗</a></div>
+<div><p>Without a close match</p><strong>5.68 → 7.94%</strong></div>
+<div><p>With a close match</p><strong>3.78 → 4.01%</strong></div></div>
+<p class="intro"><span class="tag">[M]</span> The rate increase among articles without a close match accounts for 1.94 of the overall 2.11 percentage points. A separate comparison asks how headlines vary on closely matching text. Across 296,200 groups, 83.77% differed in wording and 8.02% contained headlines both with and without a forward-reference cue.</p>
+<p class="intro caution"><span class="tag">[I]</span> Rewritten stories can miss the threshold. These expressions alone cannot establish how many headlines are sensationalist.</p>
+<div class="links"><a href="#figures">Compare years ↓</a><a href="tables/breakdown-change.csv">Components of the rise · CSV ↓</a><a href="en/methods.html">How we matched articles ↗</a></div>
 <p class="period">1 January 2022 – 29 November 2026 &nbsp; · &nbsp; 2026 is a partial year.</p></section>
 <div class="band"><section class="wrap" id="reports"><div class="kicker">02 &nbsp; / &nbsp; Reports</div>
 <h2>Reports and supporting materials</h2>
@@ -37,7 +38,7 @@
         <p>Same story, different headline</p></div><div class="formats">
         <a href="en/reports.html" aria-label="Research report · HTML">HTML <span>↗</span></a>
         <a href="en/reports.pdf" aria-label="Research report · PDF">PDF <span>↓</span></a></div></li><li><span class="num">02</span><div><h3><a href="en/executive.html">One-page summary</a></h3>
-        <p>What changes under a different headline?</p></div><div class="formats">
+        <p>Where did the rise happen?</p></div><div class="formats">
         <a href="en/executive.html" aria-label="One-page summary · HTML">HTML <span>↗</span></a>
         <a href="en/executive.pdf" aria-label="One-page summary · PDF">PDF <span>↓</span></a></div></li><li><span class="num">03</span><div><h3><a href="en/public-interest.html">Public-interest news</a></h3>
         <p>Which fact would let a reader act?</p></div><div class="formats">
@@ -64,8 +65,8 @@
 <section class="wrap" id="figures"><div class="kicker">03 &nbsp; / &nbsp; Figures</div>
 <div class="explore"><div><h2>Explore the data</h2>
 <label for="choose">Choose a figure</label>
-<select id="choose"><option value="F01.1" >F01.1 · Monthly trend</option><option value="F01.2" >F01.2 · Headline features</option><option value="F02.1" selected>F02.1 · Headline differences</option><option value="F02.2" >F02.2 · Similarity threshold</option><option value="F03.1" >F03.1 · Topics</option><option value="F03.2" >F03.2 · Position in the article</option><option value="F04.1" >F04.1 · Publisher groups</option><option value="F04.2" >F04.2 · Facebook shares</option></select>
-<p>Every chart includes a link to its source table. The monthly series also marks changes in data collection.</p>
+<select id="choose"><option value="F01.1" >F01.1 · Monthly trend</option><option value="F01.2" >F01.2 · Headline features</option><option value="F02.1" >F02.1 · Headline differences</option><option value="F02.2" >F02.2 · Similarity threshold</option><option value="F03.1" >F03.1 · Topics</option><option value="F03.2" >F03.2 · Position in the article</option><option value="F04.1" >F04.1 · Publisher groups</option><option value="F04.2" >F04.2 · Facebook shares</option><option value="F05.1" selected>F05.1 · Articles with and without a match</option></select>
+<p>Every chart includes a link to its source table. The time series also mark changes in data collection.</p>
 <div class="links"><a href="https://github.com/lusiki/Senzacionalizam/tree/main/docs/tables">All tables ↗</a>
 <a href="validation/diary.csv">Collection diary ↓</a></div></div>
 <div aria-live="polite"><figure id="fig-F01.1" hidden>
@@ -78,7 +79,7 @@
         <figcaption><span class="tag">[M] F01.2</span> Bars show the share of headlines containing each feature. Forward references and question marks were almost equally common.</figcaption>
         <div class="links"><a href="tables/F01.2.csv">Data · CSV ↓</a>
         <a href="figures/F01.2-en.svg">Full size · SVG ↗</a>
-        <span>HR-7bae13c276</span></div></figure><figure id="fig-F02.1" >
+        <span>HR-7bae13c276</span></div></figure><figure id="fig-F02.1" hidden>
         <a href="figures/F02.1-en.svg"><img alt="Headline differences · F02.1" src="figures/F02.1-en.png" loading="lazy"></a>
         <figcaption><span class="tag">[M] F02.1</span> Each group counts once if its headlines differ on the indicated feature. Differences in wording far outnumbered changes in the affect marker.</figcaption>
         <div class="links"><a href="tables/F02.1.csv">Data · CSV ↓</a>
@@ -108,6 +109,11 @@
         <figcaption><span class="tag">[M] F04.2</span> Means account for page, month and topic under two linkage rules. The cue group had more shares only under the opening rule.</figcaption>
         <div class="links"><a href="tables/F04.2.csv">Data · CSV ↓</a>
         <a href="figures/F04.2-en.svg">Full size · SVG ↗</a>
+        <span>HR-7bae13c276</span></div></figure><figure id="fig-F05.1" >
+        <a href="figures/F05.1-en.svg"><img alt="Articles with and without a match · F05.1" src="figures/F05.1-en.png" loading="lazy"></a>
+        <figcaption><span class="tag">[M] F05.1</span> Lines show the annual share of headlines with a forward-reference cue. The share rose more among articles without a close match at another outlet.</figcaption>
+        <div class="links"><a href="tables/F05.1.csv">Data · CSV ↓</a>
+        <a href="figures/F05.1-en.svg">Full size · SVG ↗</a>
         <span>HR-7bae13c276</span></div></figure></div></div></section>
 </main><footer><div class="wrap"><div class="kicker">Sensationalism &nbsp; / &nbsp; HR-7bae13c276</div>
 <p>An independent study of Croatian digital media. [M] marks measurements and [I] interpretation. This edition shares aggregate data. Repeating the original extraction requires separate archive access.</p>

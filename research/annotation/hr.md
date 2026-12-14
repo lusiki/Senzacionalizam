@@ -6,6 +6,15 @@
 
 Čitajte naslov s portala i pripadajući članak onako kako su pohranjeni u arhivi. Procijenite što iz njih čitatelj može doznati. Ne nagađajte o namjerama uredništva, ne otvarajte današnju inačicu stranice i ne prosuđujte istinitost vijesti. Naslov može biti emocionalno obojen i vjerno prenijeti sadržaj članka.
 
+## Prva provjera iznosa
+
+Za zasebnu vježbu odabrano je 200 članaka o mirovinama te porezima i naknadama, po 20 za svaku temu i godinu. Izraz u naslovu upućuje na nastavak, a pravilo za iznos prepoznalo je iznos samo u tekstu. Ovu vježbu držite odvojeno od uzorka za razvoj i provjeru pravila. Ocjene neovisnih čitatelja još nemamo.
+
+1. Prije čitanja teksta zapišite na koje bi pitanje naslov trebao odgovoriti. Dopustite i mogućnost da čitatelj uopće ne očekuje iznos.
+2. Nakon čitanja označite odgovara li na pitanje jedan iznos, više njih ili nijedan. Kad se ne može odlučiti, odaberite »nejasno«.
+3. Razlikujte novu isplatu od ranije, najavljenu od potvrđene, prosjek od osobnog iznosa. Navedite kome iznos pripada i ima li naslov mjesta za nužan uvjet.
+4. Izbor je namjeran. Za procjenu koliko često iznos izostaje treba provjeriti i naslove bez izraza. [Raspodjela za vježbu](../../docs/tables/money-queue.csv)
+
 ## Priprema za čitanje
 
 Planiramo obuhvatiti **4 000 parova** naslova i članaka raspoređenih po godinama i temama. Za svaku skupinu zabilježite koliko je članaka zadovoljilo uvjete, koliko ih je odabrano i gdje nije bilo moguće ispuniti kvotu. U lokalnom popisu uzorka sačuvajte polja `item_id`, `story_id`, `partition`, `year` i `topic`. Svakom čitatelju nasumično promijenite redoslijed članaka. Čitatelj najprije dobiva samo `item_id` i `headline`. Tek nakon što zabilježi prve procjene, dobiva drugu datoteku koja uz ta polja sadržava i izvorni tekst članka (`body`) sa sačuvanom interpunkcijom i velikim i malim slovima. Sakrijte podatke o povezanim člancima, nakladniku, računalnim oznakama i odazivu publike. Zabilježite kada se nakladnik može prepoznati iz samog teksta.

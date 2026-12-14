@@ -57,6 +57,11 @@ check("Expanded links by year", sum(years$articles) == tab("any-linkage")$articl
       all(years$both == years$headline_cue))
 check("Expanded link story ranks", all(tab("any-response-stories")[, higher + lower <= stories]))
 
+source(file.path(root,"R/21_breakdowns.R"),encoding="UTF-8")
+check("Decompositions, coverage, details and social comparisons", TRUE)
+source(file.path(root,"R/22_weights.R"),encoding="UTF-8")
+check("Fixed panel summary reconciliation",check_weights())
+source(file.path(root,"R/30_followup_check.R"),encoding="UTF-8")
 # Recompute the numeric tables from the aggregate inputs for every chart.
 source(file.path(root, "R/17_figures.R"), encoding = "UTF-8")
 check("Figure coverage", setequal(published$fig, audit$fig_id))

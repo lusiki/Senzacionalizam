@@ -12,9 +12,25 @@ How do headlines change when different publishers run nearly identical stories?
 
 ## Nalazi · Findings
 
-**[M]** Analizirali smo **7.727.248 članaka** sa 120 portala i skupina domena od 1. siječnja 2022. do 29. studenoga 2026. Usporedili smo cjelovite tekstove s različitih portala objavljene u razmaku do dva kalendarska dana. Povezivanjem parova sa sličnošću od najmanje 90 % dobili smo **296.200 skupova**.
+**[M]** U 7.727.248 članaka sa 120 portala i skupina domena tražili smo izraze poput *evo* i *pogledajte*. Udio naslova s barem jednim takvim izrazom porastao je s **5,37 % u 2022. na 7,48 % u dijelu 2026. do 29. studenoga**. Gotovo cijeli porast dolazi iz skupine članaka za koje na drugom portalu nismo pronašli dovoljno sličan tekst.
 
-**[M]** We examined **7,727,248 articles** across 120 outlet groups from 1 January 2022 to 29 November 2026. We compared full texts published by different outlets within two calendar days of one another. Linking pairs at a minimum similarity of 90% produced **296,200 groups**.
+**[M]** We searched 7,727,248 headlines from 120 outlet groups for expressions such as *evo* and *pogledajte*. The share of headlines with at least one such expression rose from **5.37% in 2022 to 7.48% in 2026 through 29 November**. Almost all the growth came from articles without a close match at another outlet.
+
+[![Udio naslova koji upućuju na nastavak prema sličnosti tekstova · Headline cue rates with and without a close match](docs/figures/F05.1-hr.png)](https://lusiki.github.io/Senzacionalizam/#figures)
+
+[English chart](docs/figures/F05.1-en.png) · [Podaci · Chart data](docs/tables/F05.1.csv) · [Raščlamba porasta · Components of the rise](docs/tables/breakdown-change.csv) · [Stalni udjeli portala · Fixed outlet weights](docs/tables/weights.csv)
+
+**[M]** Od 2,11 postotnih bodova porasta, 1,94 pripisujemo porastu udjela unutar skupine bez bliskog para, 0,03 porastu u skupini s parom i 0,14 promjeni sastava zbirke. Par povezuje tekstove s različitih portala uz sličnost od barem 90 % i razmak do dva kalendarska dana.
+
+**[M]** Of the 2.11 percentage points, 1.94 came from the rate increase among articles without a close match, 0.03 from the rate increase among matched articles and 0.14 from shifts in their relative sizes. A match requires at least 90% body similarity across outlets within two calendar days.
+
+**[I]** I znatno prerađena vijest može ostati bez para. Udio izraza sam po sebi ne mjeri senzacionalizam.  
+**[I]** Extensively rewritten news may also have no close match. The cue rate alone cannot measure sensationalism.
+
+### Drugo pitanje · A separate comparison
+
+**[M]** Koliko se naslovi razlikuju unutar 296.200 skupova vrlo sličnih tekstova?  
+**[M]** How often did headlines vary within the 296,200 groups of closely matching texts?
 
 | [M] Udio skupova | HR | Share of groups | EN |
 |:---|---:|:---|---:|
@@ -22,11 +38,14 @@ How do headlines change when different publishers run nearly identical stories?
 | Samo neki naslovi upućuju na nastavak prema popisu izraza | **8,02 %** | Only some headlines contain a forward-reference cue | **8.02%** |
 | Samo neki naslovi sadrže emocionalno obojenu riječ s užeg popisa | **3,26 %** | Only some headlines use a word on the narrow affect list | **3.26%** |
 
-**[I]** Riječi poput *evo* i *pogledajte* mogu najaviti odgovor, ali i pomoći čitatelju da ga odmah pronađe. Iz udjela tih izraza ne možemo zaključiti koliko je naslova senzacionalističko.
+**[M]** Kad se u tekstu o mirovinama, radu ili porezima i naknadama spominje iznos, iznos nalazimo u 13,34 % naslova koji upućuju na nastavak i 19,00 % ostalih naslova. Među 86.556 takvih članaka s iznosom samo u tekstu, 75.688 naslova (87,44 %) nije upućivalo na nastavak.
 
-**[I]** Words such as *evo* and *pogledajte* can tease an answer or help readers find it immediately. Their frequency cannot tell us how many headlines are sensationalist.
+**[M]** Among articles about pensions, work or taxes and benefits with an amount in the body, a monetary expression appeared in 13.34% of headlines with a cue and 19.00% without. Of 86,556 articles across these topics with money in the body alone, 75,688 (87.44%) had no cue.
 
-[Podaci uz nalaze · Results CSV](docs/tables/F02.1.csv) &nbsp; / &nbsp; [Pragovi sličnosti · Matching thresholds](docs/tables/similarity.csv) &nbsp; / &nbsp; [Izrazi · Cue definitions](docs/dictionaries/rules.csv)
+**[I]** Pri provjeri naslova vrijedi krenuti od podatka koji čitatelj treba. Broj dijeljenja na Facebooku ne govori koliko je čitatelja otvorilo članak.  
+**[I]** Start an editorial review with the fact a reader needs. Facebook shares cannot tell us how many readers opened an article.
+
+[Novčani iznosi · Monetary expressions](docs/tables/breakdown-detail.csv) · [Facebook](docs/tables/breakdown-facebook.csv) · [Podaci uz nalaze · Results CSV](docs/tables/F02.1.csv) &nbsp; / &nbsp; [Pragovi sličnosti · Matching thresholds](docs/tables/similarity.csv) &nbsp; / &nbsp; [Izrazi · Cue definitions](docs/dictionaries/rules.csv)
 
 ## Prilozi · Supporting reports
 
@@ -54,9 +73,9 @@ The final two documents describe proposed work. Independent human coding and the
 Rscript run.R
 ```
 
-**[M]** označava mjerenje, **[I]** tumačenje. Naredba provjerava objavljene tablice. Za ponavljanje izvorne obrade potreban je zaseban pristup arhivi i popisima izvora. Javno izdanje izostavlja licencirane tekstove, pojedinačne objave i rezultate pojedinih portala i stranica.
+**[M]** označava mjerenje, **[I]** tumačenje. Naredba provjerava objavljene tablice. Za ponavljanje izvorne obrade potreban je zaseban pristup arhivi i popisima izvora. Javno izdanje izostavlja licencirane tekstove, pojedinačne objave i rezultate pojedinih portala i stranica. Zasebno prikazujemo zaokružen obuhvat neimenovane agencije i zbirne usporedbe s člancima portala.
 
-**[M]** marks measured results and **[I]** interpretation. The command checks the published tables. Repeating the original extraction requires separate access to the archive and source lists. This edition excludes licensed texts, individual posts and per-outlet or per-page results.
+**[M]** marks measured results and **[I]** interpretation. The command checks the published tables. Repeating the original extraction requires separate access to the archive and source lists. This edition excludes licensed texts, individual posts and per-outlet or per-page results. The separate agency website comparison includes rounded coverage for one unnamed agency.
 
 ---
 

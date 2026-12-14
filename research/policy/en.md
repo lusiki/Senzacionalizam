@@ -6,6 +6,8 @@
 
 [I] These results support testing a specific editorial check. They offer little basis for prescribing a house style or promising extra traffic. The proposals below are editorial choices for discussion.
 
+[M] In the pension, work and tax or benefit screens we found 86,556 articles with a monetary expression in the body alone. In 87.44% of those cases the headline had no forward-reference cue. [I] A review that starts by looking only for words such as *evo* would miss most of them. [Monetary expressions](../../docs/tables/breakdown-detail.csv)
+
 ## The minimum useful fact
 
 Before publication, ask a colleague to read just the headline. Which person, place or product is affected? What has changed? Which uncertainty would alter the meaning? If the colleague cannot answer, check whether the article contains the missing fact.
@@ -28,6 +30,8 @@ If the source does not establish a detail, state the uncertainty. If a location 
 - Have independent readers assess the relevance of the proposed fact using the [annotation protocol](../annotation/en.md). Publish disagreements, uncertain cases and validation errors by topic.
 - Offer each participating publisher a confidential check of its mapping, coverage and interpretation. Publish aggregate comparisons only after the rights and ethics review.
 - Test perceived headline completeness, satisfaction and willingness to return with the [planned experiment](../experiment/en.md). Use actual click observations to discuss click behaviour.
+
+Start with pensions and taxes or benefits. Ask whether a single amount answers the question raised by the headline. Record cases with multiple possible answers. In the annual comparison also hold publisher shares and calendar endpoints fixed.
 
 ## A decision rule for the first round
 

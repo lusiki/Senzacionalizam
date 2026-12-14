@@ -41,6 +41,24 @@ fb-linkage,TRUE
 any-linkage,TRUE
 Expanded links by year,TRUE
 Expanded link story ranks,TRUE
+"Decompositions, coverage, details and social comparisons",TRUE
+Fixed panel summary reconciliation,TRUE
+Annual form totals and original union,TRUE
+Form counts by length,TRUE
+Cue denominators by length,TRUE
+Form counts by topic,TRUE
+Cue denominators by topic,TRUE
+Form counts by scope,TRUE
+Cue denominators by scope,TRUE
+Form counts by match,TRUE
+Cue denominators by match,TRUE
+Close matches agree with original counts,TRUE
+Intermediate endpoints and overlap,TRUE
+Direct pairs,TRUE
+Band exhaustive check,TRUE
+Earlier reference comparison,TRUE
+Common opening disclosure screen,TRUE
+Proposed reading queue,TRUE
 F01.1 source values,TRUE
 F01.2 source values,TRUE
 F02.1 source values,TRUE
@@ -49,6 +67,9 @@ F03.1 source values,TRUE
 F03.2 source values,TRUE
 F04.1 source values,TRUE
 F04.2 source values,TRUE
+F05.1 article and cue denominators,TRUE
+F05.1 source values,TRUE
+F05.1 captions,TRUE
 Figure captions and versions,TRUE
 Figure coverage,TRUE
 F01.1 images and edition,TRUE
@@ -59,4 +80,5 @@ F03.1 images and edition,TRUE
 F03.2 images and edition,TRUE
 F04.1 images and edition,TRUE
 F04.2 images and edition,TRUE
+F05.1 images and edition,TRUE
 No record or publisher identifiers in table headers,TRUE

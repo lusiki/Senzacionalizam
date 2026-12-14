@@ -2,11 +2,13 @@
 
 *Pregled hrvatskih i međunarodnih istraživanja · 14. prosinca 2026.*
 
-[I] Kad se iz trgovina povlači hrana, za uznemirujući naslov može biti itekako dobrih razloga. I sasvim mirno sročen naslov može kupca ostaviti u nedoumici ima li taj proizvod kod kuće. Koliko snažno naslov opisuje događaj? Koji bi podatak čitatelju pomogao da odluči što učiniti? Gdje ga u članku može naći?
+[I] Kad umirovljenik pregleda naslove, možda ga zanima datum isplate, možda iznos, a možda tko ima pravo na isplatu. Čak i naslov s točnim iznosom može ostaviti najvažnije pitanje otvorenim. Po čemu će čitatelj prepoznati da ga se vijest tiče?
 
 [I] U ovom su pregledu izvorni znanstveni radovi, ispravak podataka o istraživačkoj arhivi i dokumenti hrvatskih ustanova i udruga. Poveznice vode do izvora. Oznaka [I] prati tumačenje važnosti tih radova za ovo istraživanje. Sve brojke iz tuđih istraživanja, odgovori iz anketa i tuđe ocjene naslova ostaju izvan izračuna na našoj građi.
 
 ## Što uopće brojimo kad govorimo o senzacionalizmu?
+
+[I] [Dor (2003.)](https://cris.tau.ac.il/en/publications/on-newspaper-headlines-as-relevance-optimizers/) pratio je kako se u uredništvu jednih dnevnih novina biraju naslovi. Po njegovu tumačenju dobar naslov čitatelju olakšava procjenu zašto mu je vijest važna. Koji mu podatak treba ovisi i o tome što već zna. U vijesti o mirovinama to se može provjeriti jednostavnim pitanjem. Može li čitatelj već iz naslova zaključiti odnosi li se najavljeni iznos na njega?
 
 [I] [Grabe, Zhou i Barnett](https://www.tandfonline.com/doi/abs/10.1207/s15506878jobem4504_6) u istraživanju televizijskih vijesti razlučili su temu priloga od načina na koji je prikazana. To je korisno i pri čitanju naslova. Događaj može biti dovoljno potresan da objasni izbor snažne riječi. Kad uz gotovo isti tekst stoje različiti naslovi, krug mogućih objašnjenja sužava se, osobito ako se podatak koji nas zanima nalazi u oba članka.
 
@@ -26,6 +28,8 @@
 
 ## Kad dva portala objave isti tekst
 
+[I] [Cagé, Hervé i Viaud (2020.)](https://juliacage.com/wp-content/uploads/2020/07/Cage-Herve-Viaud-2020.pdf) pratili su kako su francuski mediji 2013. na internetu prenosili dijelove članaka. Uočili su da se tekstovi često preuzimaju i da mediji koji donose izvorne sadržaje u pravilu privlače više čitatelja. U našoj zbirci članak s nekoliko preuzetih odlomaka može ostati ispod praga sličnosti od 90 %. Ako članku nismo našli par, još ne znamo koliko je njegov sadržaj izvoran.
+
 [I] [Nicholls](https://ijoc.org/index.php/ijoc/article/download/9904/2777) je provjerio koliko se pouzdano zajednički dijelovi članaka mogu otkriti usporedbom nizova riječi. U podudarnostima se mogu prepoznati tragovi agencijske vijesti, priopćenja, zajedničkog izvora ili slučajne sličnosti. U našem istraživanju upareni članci imaju vrlo sličan tekst. Za odgovor na pitanja od koga je vijest potekla, tko je sastavio prvi naslov i je li prijenos bio odobren trebalo bi pronaći druge dokaze.
 
 [I] [Kuiken i suradnici](https://anneschuth.nl/assets/Effective-Headlines-of-Newspaper-Articles-in-a-Digital-Environment.pdf) na raspolaganju su imali izvorne naslove, naslove koje su preoblikovali urednici nizozemskog digitalnog kioska Blendle i podatke o otvaranju članaka iz biltena. Znali su koji je naslov nastao prvi. Uz nekoliko obilježja naslova zabilježili su veći udio klikova, no samo na temelju tih obilježja teško su predviđali uspjeh pojedinog naslova. U usporedbi hrvatskih portala redoslijed često ostaje nepoznat. Možemo izračunati u kojem se dijelu zajedničkih vijesti naslovi razlikuju po određenom obilježju. U nazivnik valja uključiti i one s jednakim naslovima. Kad svaka vijest vrijedi jednako, manji je utjecaj vijesti koju je prenio velik broj portala.
@@ -41,6 +45,10 @@
 [I] Razumijevanje zaslužuje zasebnu provjeru. U pokusima [Eckera i suradnika](https://pubmed.ncbi.nlm.nih.gov/25347407/) isticanje sporedne pojedinosti u naslovu utjecalo je na pamćenje i zaključivanje čitatelja. U Hrvatskoj bi se čitatelje moglo zamoliti da već nakon naslova odrede na koji se proizvod, mjesto ili skupinu ljudi obavijest odnosi. Isto bi pitanje dobili nakon čitanja članka. Razlika u točnosti njihovih odgovora otkrila bi nešto što iz arhive članaka ne možemo doznati.
 
 ## Klik, odaziv i povjerenje
+
+[I] Koliko često ljudi otvore poveznicu prije nego što je podijele? [Sundar i suradnici (2025.)](https://www.nature.com/articles/s41562-024-02067-4) proučili su dijeljenja poveznica na Facebooku od 2017. do 2020. U otprilike 75 % slučajeva nije zabilježeno da je osoba prije dijeljenja kliknula na poveznicu. Možda je članak već pročitala drugdje. U hrvatskoj arhivi nemamo podatke o prethodnim klikovima. Zato ne možemo izračunati taj udio ni iz broja dijeljenja zaključiti koliko je bilo klikova.
+
+[I] [Mukherjee, Dutta i De Bruyn (2022.)](https://pubmed.ncbi.nlm.nih.gov/35125556/) proučili su koliko su često korisnici Twittera dijelili 19.386 članaka koje je objavilo 27 nakladnika. Članke označene kao mamac za klik korisnici su u prosjeku rjeđe dijelili. U hrvatskim naslovima tražimo pojedine izraze poput riječi *evo*. Već iza te riječi može stajati odgovor. Zato iz nalaza o Twitteru ne možemo predvidjeti koliko će često korisnici Facebooka dijeliti hrvatsku objavu koja sadrži tu riječ.
 
 [I] [Robertson i suradnici](https://www.nature.com/articles/s41562-023-01538-4) u pokusima s naslovima portala Upworthy bilježe veći udio klikova uz riječi negativnog značenja. [Aubin Le Quéré i Matias](https://www.nature.com/articles/s41598-024-81575-9.pdf) ustanovili su da dodatna pojedinost pomaže kad su ostale inačice naslova vrlo neodređene. Kad su već dovoljno konkretne, dodatni podatak može smanjiti udio klikova. Oba se rada oslanjaju na istu američku arhivu. Bilo bi pogrešno uzeti ih kao neovisne potvrde na različitim tržištima.
 

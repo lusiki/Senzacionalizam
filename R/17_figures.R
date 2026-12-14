@@ -92,5 +92,6 @@ j=data.table(hr=c("Početak · s izrazom","Početak · bez izraza","Prvih 350 zn
 fig_save("F04.2",j,"Dijeljenja na Facebooku po objavi","Facebook shares per post",
  c("Prosjeci uzimaju u obzir stranicu, mjesec i temu, uz dva načina povezivanja.","Skupina s izrazom ima više dijeljenja samo uz podudaranje na početku."),
  c("Means account for page, month and topic under two linkage rules.","The cue group had more shares only under the opening rule."),unit="count")
+source(file.path(root,"R/23_chart.R"),encoding="UTF-8")
 published=fread("figures/captions.csv",encoding="UTF-8")
 check("Figure captions and versions",identical(as.data.frame(rbindlist(rec)),as.data.frame(published)))

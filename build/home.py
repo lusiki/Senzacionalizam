@@ -28,6 +28,7 @@ FIGS = [
     ('Mjesto podatka u tekstu','Position in the article'),
     ('Skupine portala','Publisher groups'),
     ('Dijeljenja na Facebooku','Facebook shares'),
+    ('Članci s parom i bez njega','Articles with and without a match'),
 ]
 
 def read(name):
@@ -57,7 +58,7 @@ def build(lang):
     for i,(c,f) in enumerate(zip(captions, FIGS)):
         key = c["fig"]
         label = t(*f)
-        current = i==2
+        current = key=="F05.1"
         choices += f'<option value="{key}" {"selected" if current else ""}>{key} · {label}</option>'
         charts += f"""<figure id="fig-{key}" {'' if current else 'hidden'}>
         <a href="figures/{key}-{lang}.svg"><img alt="{label} · {key}" src="figures/{key}-{lang}.png" loading="lazy"></a>
@@ -89,13 +90,14 @@ def build(lang):
 <img class="papers" src="assets/papers.svg" alt=""></div></div></header>
 <main id="main"><section class="wrap" id="findings">
 <div class="kicker">01 &nbsp; / &nbsp; {nav[0]}</div>
-<h2>{t("Što se mijenja u naslovu?","What changes in the headline?")}</h2>
-<p class="intro"><span class="tag">[M]</span> {t("Pregledali smo 7.727.248 članaka sa 120 portala i skupina domena. Članke s različitih portala povezali smo ako su objavljeni u razmaku do dva kalendarska dana i ako je sličnost tekstova bila barem 90&nbsp;%. Tako smo dobili 296.200 skupova.","We examined 7,727,248 articles from 120 outlet groups. We linked articles from different outlets published within two calendar days of each other when their full texts were at least 90% similar. Those links formed 296,200 groups.")}</p>
+<h2>{t("Gdje su takvi naslovi postali češći?","Where did these headlines become more common?")}</h2>
+<p class="intro"><span class="tag">[M]</span> {t("U 7.727.248 članaka sa 120 portala i skupina domena tražili smo izraze poput <i>evo</i> i <i>pogledajte</i>. Od 2022. do dostupnog dijela 2026. udio naslova s barem jednim takvim izrazom porastao je s 5,37&nbsp;% na 7,48&nbsp;%. Razdvojili smo članke prema tome jesmo li u razmaku do dva kalendarska dana na drugom portalu našli tekst sličan barem 90&nbsp;%.","We looked for expressions such as <i>evo</i> and <i>pogledajte</i> in the headlines of 7,727,248 articles from 120 outlet groups. The share of headlines with at least one such expression rose from 5.37% in 2022 to 7.48% in partial 2026. We checked whether each article had a match at another outlet within two calendar days, using a minimum full-text similarity of 90%.")}</p>
 <div class="stats">
-<div><strong>{t("83,77 %","83.77%")}</strong><p>{t("U 248.112 skupova naslovi su se razlikovali po riječima.","In 248,112 groups, headlines differed in wording.")}</p></div>
-<div><strong>{t("8,02 %","8.02%")}</strong><p>{t("U 23.752 skupa neki su naslovi sadržavali izraz poput »evo« ili »pogledajte«, a drugi nisu.","In 23,752 groups, some headlines used a forward reference such as <i>evo</i> or <i>pogledajte</i> and others did not.")}</p></div></div>
-<p class="intro"><span class="tag">[I]</span> {t("Promjena riječi mnogo je češća od promjene u upućivanju na nastavak. Iz tih udjela ne možemo zaključiti koliko je naslova senzacionalističko ni zašto je uredništvo odabralo određene riječi.","Wording varied far more often than the use of forward references. Neither percentage tells us how many headlines were sensationalist or why editors chose particular words.")}</p>
-<div class="links"><a href="tables/similarity.csv">{t("Usporedba pragova","Compare thresholds")} · CSV ↓</a><a href="{lang}/methods.html">{t("Kako smo povezali članke","How we matched articles")} ↗</a></div>
+<div><p>{t("Bez bliskog para","Without a close match")}</p><strong>{t("5,68 → 7,94 %","5.68 → 7.94%")}</strong></div>
+<div><p>{t("S bliskim parom","With a close match")}</p><strong>{t("3,78 → 4,01 %","3.78 → 4.01%")}</strong></div></div>
+<p class="intro"><span class="tag">[M]</span> {t("Porast udjela u prvoj skupini objašnjava 1,94 od ukupno 2,11 postotnih bodova. Drugo je pitanje koliko se razlikuju naslovi uz vrlo sličan tekst. U 83,77&nbsp;% od 296.200 skupova razlikovale su se riječi. U 8,02&nbsp;% skupova samo su neki naslovi sadržavali izraz koji upućuje na nastavak.","The rate increase among articles without a close match accounts for 1.94 of the overall 2.11 percentage points. A separate comparison asks how headlines vary on closely matching text. Across 296,200 groups, 83.77% differed in wording and 8.02% contained headlines both with and without a forward-reference cue.")}</p>
+<p class="intro caution"><span class="tag">[I]</span> {t("I prerađena vijest može ostati bez para. Sam izraz ne otkriva koliko je naslova senzacionalističko.","Rewritten stories can miss the threshold. These expressions alone cannot establish how many headlines are sensationalist.")}</p>
+<div class="links"><a href="#figures">{t("Usporedite godine","Compare years")} ↓</a><a href="tables/breakdown-change.csv">{t("Raščlamba porasta","Components of the rise")} · CSV ↓</a><a href="{lang}/methods.html">{t("Kako smo povezali članke","How we matched articles")} ↗</a></div>
 <p class="period">{date} &nbsp; · &nbsp; {t("Podaci za 2026. obuhvaćaju dio godine.","2026 is a partial year.")}</p></section>
 <div class="band"><section class="wrap" id="reports"><div class="kicker">02 &nbsp; / &nbsp; {nav[1]}</div>
 <h2>{t("Izvještaji i prilozi","Reports and supporting materials")}</h2>
@@ -105,7 +107,7 @@ def build(lang):
 <div class="explore"><div><h2>{t("Pogled u podatke","Explore the data")}</h2>
 <label for="choose">{t("Odaberite grafikon","Choose a figure")}</label>
 <select id="choose">{choices}</select>
-<p>{t("Uz svaki grafikon možete preuzeti tablicu iz koje je nastao. U mjesečnom nizu označene su i promjene u prikupljanju podataka.","Every chart includes a link to its source table. The monthly series also marks changes in data collection.")}</p>
+<p>{t("Uz svaki grafikon možete preuzeti tablicu iz koje je nastao. U vremenskim nizovima označene su i promjene u prikupljanju podataka.","Every chart includes a link to its source table. The time series also mark changes in data collection.")}</p>
 <div class="links"><a href="{GH}/tree/main/docs/tables">{t("Sve tablice","All tables")} ↗</a>
 <a href="validation/diary.csv">{t("Dnevnik prikupljanja","Collection diary")} ↓</a></div></div>
 <div aria-live="polite">{charts}</div></div></section>

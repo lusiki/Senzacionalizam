@@ -6,6 +6,15 @@
 
 The unit is one archived web headline paired with its own article. Decide what a reader could learn from that pair. Do not infer the newsroom's intentions, consult a live page or assess the truth of an event. A headline can use emotional language and accurately describe the article.
 
+## First reading exercise on money
+
+A separate exercise draws 200 pension and tax or benefit articles, 20 per topic and year. The title carries a cue and only the body matches the amount rule. Keep these records separate from development and validation. Independent ratings remain outstanding.
+
+1. Before seeing the body, record the question the title suggests. Allow the possibility that the reader expects no amount at all.
+2. After reading, decide whether one amount, several or none answer that question. Use “unclear” where the evidence is insufficient.
+3. Distinguish current payments from earlier ones, proposed sums from confirmed ones and averages from personal entitlements. Record who qualifies and whether the title could retain the necessary condition.
+4. This is a targeted exercise. An estimate of missing information also requires reviewing headlines without a cue. [Exercise allocation](../../docs/tables/money-queue.csv)
+
 ## Preparing the reading sets
 
 Aim for **4,000 pairs** spread across year and topic. Record the achieved size, the number of eligible and selected items in each stratum, and any unfilled quotas. Preserve the local sample manifest with `item_id`, `story_id`, `partition`, `year` and `topic`. Give each reader a shuffled file with `item_id` and `headline`. Once first-pass decisions are recorded, supply the matching second file with `item_id`, `headline` and the archived `body`, preserving punctuation and case. Keep the group key, source metadata, algorithmic predictions and audience response out of view. Log cases where the text itself reveals a publisher.

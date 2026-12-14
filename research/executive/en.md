@@ -1,25 +1,28 @@
-# What changes under a different headline?
+# Where did the rise happen?
 
-*Briefing for publishers and policymakers · HR-7bae13c276 · public edition*
+*Briefing for publishers and policymakers · HR-7bae13c276*
 
-[M] We examined 7,727,248 archived headlines and their article texts from 120 Croatian outlet groups between 1 January 2022 and 29 November 2026. A forward-reference expression such as *evo*, *provjerite* or *ova namirnica* appeared in 6.73% of titles.
+[M] We looked for expressions such as *evo* or *pogledajte* in 7,727,248 headlines from 120 Croatian outlet groups. The share of headlines with at least one such expression rose from **5.37% in 2022 to 7.48% in 2026 through 29 November**. Most of the increase occurred in articles without a close match at another outlet.
 
-[I] **That percentage cannot stand for the prevalence of sensationalism.** A prompt may help people act or delay the answer they need. The distinction depends on the text that follows.
+| [M] Article headlines | 2022 | 2023 | 2024 | 2025 | 2026 to 29 Nov |
+|---|---:|---:|---:|---:|---:|
+| With a close match | 3.78% | 4.49% | 4.57% | 3.96% | 4.01% |
+| Without a close match | 5.68% | 6.46% | 7.52% | 7.88% | 7.94% |
 
-## Three findings for a newsroom
+[M] A match means at least 90% similarity between article texts published within two calendar days. Of the 2.11 percentage points, 1.94 came from the rate increase in the second row, 0.03 from the first and 0.14 from a shift in the mix. In 296,200 groups of close matches, wording differed in 83.77% and the presence of a cue in 8.02%.
 
-| Question | Observed result |
-|---|---|
-| How much do titles vary on similar stories? | [M] Of 296,200 groups, 83.77% differed in wording and 8.02% differed on the presence of a forward-reference cue. |
-| Is this practice becoming more common? | [M] The share of titles with a cue rose from 5.37% to 7.48%. Among the stable sites, 60 rose and 39 fell. |
-| Does the device pay? | [M] With the same weights by page, month and topic, posts starting with the full normalised headline averaged 7.91 shares with a cue and 6.95 without. Searching the first 350 characters yielded 1.09 and 1.22 respectively. |
+[M] Even at a 60% threshold the largest increase was among articles without a match, from 5.93% to 8.36%. [I] A heavily rewritten story may have no close match. An invitation can introduce an answer immediately. These figures cannot tell us how many headlines are sensationalist.
 
-[I] The comparison supplies no reliable commercial advantage. Any account of response should name the linkage rule. This study did not measure clicks, subscriptions or trust.
+## Three findings for an editor
 
-## One decision worth testing
+[M] **What grew?** *Evo* followed by a question word rose from 1.84% to 3.10%. Cue rates rose especially in weather, sport, pensions and taxes or benefits. Across 99 stable outlets, holding their 2022 shares fixed reduced the increase from 2.18 points to 1.66.
 
-[M] In 7,798 pairs of closely matching pension articles with the same first monetary expression in the body, 514 pairs repeated that expression in just one headline. [I] An editor can check whether this particular amount would tell readers if the change affects them.
+[M] **What might readers miss?** When an article about pensions, work or taxes and benefits mentioned money, an amount appeared in 13.34% of headlines with a cue and 19.00% without. Of 86,556 articles across these topics with money in the body alone, 75,688 (87.44%) had no cue.
 
-[I] Start a review with pensions, weather alerts and product withdrawals. Define the decision-relevant fact for each category, then independently read the article. The project has prepared 4,000 items for this work. Independent reader ratings are still outstanding.
+[M] **What about Facebook?** The average share difference changed direction with the linking rule. On closely matching stories, relative share ranks were almost equal. [I] Public reactions show no clear reward or penalty. Clicks and subscriptions were unobserved.
 
-[Full report](../reports/en.md) · [Public interest](../public-interest/en.md) · [Editorial guidance](../policy/en.md) · [Methods](../methods/en.md)
+## What to try
+
+[I] Ask whether one amount in the article answers the reader’s question. If it does, try giving that amount and who qualifies in the headline. Test understanding and opening separately.
+
+[Full report](../reports/en.md) · [Annual rates](../../docs/tables/breakdown-rates.csv) · [Public interest](../public-interest/en.md) · [Recommendations](../policy/en.md) · [Methods](../methods/en.md)
