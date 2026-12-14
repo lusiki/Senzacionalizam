@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.csv -text
+*.png binary
+*.woff2 binary
+*.pdf binary
+docs/research-plan/design.md -text

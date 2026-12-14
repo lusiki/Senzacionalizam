@@ -1,0 +1,34 @@
+source("R/frame.R")
+source("R/features.R")
+x=fread("tables/publisher-years.csv")[stable==TRUE&year%in%c(2022,2026)]
+x[,without:=100*(sum(cues)-cues)/(sum(articles)-articles),year]
+j=merge(x[year==2022],x[year==2026],by="outlet")
+j[,delta:=cue_pct.y-cue_pct.x]
+fwrite(j[,.(sites=.N,up=sum(delta>0),down=sum(delta<0),same=sum(delta==0),median=median(delta),min_exclusion=min(without.y-without.x),max_exclusion=max(without.y-without.x))],"tables/change-sites.csv")
+s=fread("tables/publishers.csv")[stable==TRUE,.(sites=.N,low=quantile(cue_pct,.25),med=median(cue_pct),high=quantile(cue_pct,.75)),scope]
+fwrite(s[sites>=10],"tables/benchmark.csv")
+u=readRDS(cp("groups.rds"))
+# First matching literal expression from the body, normalised and bounded by spaces.
+m=rbindlist(lapply(seq_along(batch),function(k){
+ t=readRDS(work(k,"flags"))
+ t=t[row%in%u$row&topic%in%c("recall","weather","pensions","work","taxes","traffic","safety")&!is.na(pos)]
+ if(!nrow(t))return(NULL)
+ y=readRDS(work(k))
+ y=y[match(t$row,y$row)]
+ t[,pat:=bounds(rx$pattern[match(detail,rx$name)])]
+ t[,term:=stri_trim_both(stri_extract_first_regex(y$body,pat))]
+ t[,seen:=stri_detect_fixed(paste0(" ",y$head," "),paste0(" ",term," "))]
+ t[,.(row,topic,term,seen)]
+}))
+stopifnot(!anyNA(m$term))
+g=rbindlist(lapply(seq_along(batch),function(k)readRDS(cp("matches",paste0(k,".rds")))[sim>=.9]))
+g[,l:=match(a,m$row)]
+g[,r:=match(b,m$row)]
+g=g[!is.na(l)&!is.na(r)]
+g=g[m$topic[l]==m$topic[r]&m$term[l]==m$term[r]]
+g[,topic:=m$topic[l]]
+g[,contrast:=m$seen[l]!=m$seen[r]]
+g[,both:=m$seen[l]&m$seen[r]]
+a=g[,.(pairs=.N,one_title=sum(contrast),both=sum(both),neither=sum(!contrast&!both),identical=sum(exact),one_identical=sum(contrast&exact)),topic]
+fwrite(a,"tables/same-detail.csv")
+print(a)

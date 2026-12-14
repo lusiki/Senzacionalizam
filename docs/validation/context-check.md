@@ -1,0 +1,5 @@
+# Targeted AI reading check • HR-7bae13c276
+
+[I] In each of the five-day working batches 1, 80, 150 and 225, take the first three retained records in the executed feature order satisfying cue, weather screen, a body location match and no headline location match. Read the title and full normalised body. All batches were winter periods. Seven forecasts, one retrospective and four off-topic records. All eight relevant texts supplied geography absent in the headline. This selected check identifies failure modes, without an estimate of sensitivity, specificity or precision. Rebuilding with a different tie order could change the selected records.
+
+[I] U svakoj od petodnevnih skupina 1, 80, 150 i 225 pregledana su prva tri zadržana članka po redoslijedu izračuna s upućivanjem na nastavak, temom vremena i lokacijom samo u tijelu članka. Sva su razdoblja zimska. Sedam prognoza, jedan osvrt i četiri članka druge tematike. U svih osam relevantnih tekstova naveden je zemljopisni podatak koji nije bio u naslovu. Riječ je o namjernom izboru za provjeru mogućih pogrešaka. Promjena redoslijeda kod istovjetnih vremenskih oznaka može promijeniti odabir.

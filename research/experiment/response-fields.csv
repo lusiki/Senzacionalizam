@@ -1,0 +1,17 @@
+field,allowed,en,hr
+slot,integer,concealed allocation slot,redni broj u skrivenom rasporedu
+block,integer,randomization block,blok nasumične raspodjele
+story,token,approved story identifier,šifra odobrenog članka
+arm,A|B|C,assigned variant,dodijeljena inačica
+rendered,0|1,headline rendered,naslov se prikazao
+open,0|1,opening recorded before common reading,zabilježeno otvaranje prije zajedničkog čitanja
+missing,0|1,no interpretable choice,nema pouzdanog zapisa o izboru
+read,0|1,article displayed after choice,članak prikazan nakon izbora
+credibility,1..7|NA,credibility of article,vjerodostojnost članka
+satisfaction,1..7|NA,satisfaction after reading,zadovoljstvo nakon čitanja
+return,1..7|NA,intention to return,namjera ponovnog posjeta
+subscription,1..7|NA,willingness to consider a paid subscription,spremnost na razmatranje plaćene pretplate
+other,1..7|NA,trust in the second publisher,povjerenje u drugog nakladnika
+complete,1..7|NA,perceived headline completeness,dojam o potpunosti naslova
+curious,1..7|NA,reported curiosity,iskazana znatiželja
+recognised,yes|no|unsure|NA,prior recognition,prethodna upoznatost

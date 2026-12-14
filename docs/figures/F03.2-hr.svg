@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='648.00pt' height='302.40pt' viewBox='0 0 648.00 302.40'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw2NDguMDB8MC4wMHwzMDIuNDA='>
+    <rect x='0.00' y='0.00' width='648.00' height='302.40' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHwzMDIuNDA=)'>
+<rect x='0.00' y='0.00' width='648.00' height='302.40' style='stroke-width: 1.36; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMTg3LjU1fDYyMy4wOXw0NC41OHwyMzEuNzQ='>
+    <rect x='187.55' y='44.58' width='435.54' height='187.16' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMTg3LjU1fDYyMy4wOXw0NC41OHwyMzEuNzQ=)'>
+<rect x='187.55' y='59.28' width='351.24' height='24.06' style='stroke-width: 1.36; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #00685F;' />
+<rect x='187.55' y='103.85' width='129.81' height='24.06' style='stroke-width: 1.36; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #00685F;' />
+<rect x='187.55' y='148.41' width='125.23' height='24.06' style='stroke-width: 1.36; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #00685F;' />
+<rect x='187.55' y='192.97' width='122.17' height='24.06' style='stroke-width: 1.36; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #00685F;' />
+<text x='542.74' y='75.79' style='font-size: 12.52px;fill: #142D32; font-family: "Arial";' textLength='30.38px' lengthAdjust='spacingAndGlyphs'>115,0</text>
+<text x='320.52' y='120.36' style='font-size: 12.52px;fill: #142D32; font-family: "Arial";' textLength='24.34px' lengthAdjust='spacingAndGlyphs'>42,5</text>
+<text x='315.94' y='164.92' style='font-size: 12.52px;fill: #142D32; font-family: "Arial";' textLength='24.34px' lengthAdjust='spacingAndGlyphs'>41,0</text>
+<text x='312.89' y='209.48' style='font-size: 12.52px;fill: #142D32; font-family: "Arial";' textLength='24.34px' lengthAdjust='spacingAndGlyphs'>40,0</text>
+</g>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHwzMDIuNDA=)'>
+<text x='181.28' y='209.66' text-anchor='end' style='font-size: 13.00px;fill: #142D32; font-family: "Arial";' textLength='93.44px' lengthAdjust='spacingAndGlyphs'>Vrijeme · mjesto</text>
+<text x='181.28' y='165.09' text-anchor='end' style='font-size: 13.00px;fill: #142D32; font-family: "Arial";' textLength='91.75px' lengthAdjust='spacingAndGlyphs'>Promet · mjesto</text>
+<text x='181.28' y='120.53' text-anchor='end' style='font-size: 13.00px;fill: #142D32; font-family: "Arial";' textLength='163.34px' lengthAdjust='spacingAndGlyphs'>Povlačenje · vrsta proizvoda</text>
+<text x='181.28' y='75.97' text-anchor='end' style='font-size: 13.00px;fill: #142D32; font-family: "Arial";' textLength='91.05px' lengthAdjust='spacingAndGlyphs'>Mirovine · iznos</text>
+<text x='17.93' y='28.83' style='font-size: 18.00px; font-weight: bold;fill: #142D32; font-family: "Arial";' textLength='315.19px' lengthAdjust='spacingAndGlyphs'>Na kojoj se riječi pojavljuje podatak?</text>
+<text x='17.93' y='252.92' style='font-size: 11.50px;fill: #385450; font-family: "Arial";' textLength='389.72px' lengthAdjust='spacingAndGlyphs'>Prikazan je medijan položaja prve riječi tražene vrste kad je u naslovu nema.</text>
+<text x='17.93' y='269.48' style='font-size: 11.50px;fill: #385450; font-family: "Arial";' textLength='384.59px' lengthAdjust='spacingAndGlyphs'>Izraz za iznos kod mirovina javlja se kasnije od naziva mjesta kod vremena.</text>
+<text x='17.93' y='286.04' style='font-size: 11.50px;fill: #385450; font-family: "Arial";' textLength='252.72px' lengthAdjust='spacingAndGlyphs'>F03.2   /   HR-7bae13c276   /   Tablica   F03.2.csv</text>
+</g>
+</g>
+</svg>

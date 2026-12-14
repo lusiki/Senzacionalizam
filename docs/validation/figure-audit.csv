@@ -1,0 +1,9 @@
+fig_id,fields,verdict,fallback
+F01.1,monthly mo plus cue_pct from title,can_measure,
+F01.2,annual sums of punctuation and dictionary hits,can_measure,
+F02.1,story decisions on body similarity and cue changes,can_measure,
+F02.2,similarity threshold by cue_stories and stories,can_measure,
+F03.1,topics from headline and body lead plus cues,can_approximate,Report screen hits only
+F03.2,first detail hit in body with no title hit,can_approximate,Report word position only
+F04.1,scope from roster and title screen,can_approximate,Use labelled editorial groups
+F04.2,Facebook shareCount on linked posts,can_approximate,Show alternative linkage rules separately

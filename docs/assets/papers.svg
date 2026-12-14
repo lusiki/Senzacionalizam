@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="460" viewBox="0 0 570 460" fill="none">
+<defs>
+ <pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.25" fill="#6ba77d" opacity=".52"/></pattern>
+ <g id="news" stroke="currentColor" stroke-width="4">
+  <path d="M25 29H106" stroke-width="5"/><path d="M176 29H219M25 48H219" stroke-width="2"/>
+  <path d="M25 156H114M25 168H114M25 180H114M25 192H114M25 204H88M25 234H114M25 246H114M25 258H114M25 270H114M25 282H114M25 294H72M132 156H219M132 168H219M132 180H219M132 192H192M132 222H219M132 234H219M132 246H219M132 258H219M132 270H219M132 282H192"/>
+ </g>
+</defs>
+<path d="M45 80h465v315H45z" fill="url(#grid)"/>
+<g stroke="#86c398" stroke-width="1.3"><path d="M23 110h20m-10 -10v20M507 47h20m-10 -10v20M73 397h20m-10 -10v20M499 348h20m-10 -10v20"/></g>
+<g transform="translate(57 68) rotate(-10)">
+ <path d="M0 0h244v322H0z" fill="#191c1b" stroke="#bbc7bf" stroke-width="2"/>
+ <use href="#news" color="#9bafa3"/>
+ <path d="M25 83H219M25 109H165" stroke="white" stroke-width="18"/>
+</g>
+<g transform="translate(272 73) rotate(9)">
+ <path d="M-9 10h244v322H-9z" fill="#191c1b" stroke="#191c1b" stroke-width="4"/>
+ <path d="M0 0h244v322H0z" fill="#63f485"/>
+ <use href="#news" color="#126443"/>
+ <path d="M25 83H145M25 109H219" stroke="#191c1b" stroke-width="18"/>
+</g></svg>

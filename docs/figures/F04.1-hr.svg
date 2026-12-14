@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='648.00pt' height='302.40pt' viewBox='0 0 648.00 302.40'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw2NDguMDB8MC4wMHwzMDIuNDA='>
+    <rect x='0.00' y='0.00' width='648.00' height='302.40' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHwzMDIuNDA=)'>
+<rect x='0.00' y='0.00' width='648.00' height='302.40' style='stroke-width: 1.36; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMTMyLjY2fDYyMy4wOXw0NC41OHwyMzEuNzQ='>
+    <rect x='132.66' y='44.58' width='490.43' height='187.16' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMTMyLjY2fDYyMy4wOXw0NC41OHwyMzEuNzQ=)'>
+<rect x='132.66' y='59.28' width='395.51' height='24.06' style='stroke-width: 1.36; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #00685F;' />
+<rect x='132.66' y='103.85' width='321.84' height='24.06' style='stroke-width: 1.36; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #00685F;' />
+<rect x='132.66' y='148.41' width='250.89' height='24.06' style='stroke-width: 1.36; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #00685F;' />
+<rect x='132.66' y='192.97' width='222.40' height='24.06' style='stroke-width: 1.36; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #00685F;' />
+<text x='532.78' y='75.79' style='font-size: 12.52px;fill: #142D32; font-family: "Arial";' textLength='35.47px' lengthAdjust='spacingAndGlyphs'>8,32%</text>
+<text x='459.11' y='120.36' style='font-size: 12.52px;fill: #142D32; font-family: "Arial";' textLength='35.47px' lengthAdjust='spacingAndGlyphs'>6,77%</text>
+<text x='388.17' y='164.92' style='font-size: 12.52px;fill: #142D32; font-family: "Arial";' textLength='35.47px' lengthAdjust='spacingAndGlyphs'>5,28%</text>
+<text x='359.68' y='209.48' style='font-size: 12.52px;fill: #142D32; font-family: "Arial";' textLength='35.47px' lengthAdjust='spacingAndGlyphs'>4,68%</text>
+</g>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHwzMDIuNDA=)'>
+<text x='126.39' y='209.66' text-anchor='end' style='font-size: 13.00px;fill: #142D32; font-family: "Arial";' textLength='79.52px' lengthAdjust='spacingAndGlyphs'>Specijalizirani</text>
+<text x='126.39' y='165.09' text-anchor='end' style='font-size: 13.00px;fill: #142D32; font-family: "Arial";' textLength='108.45px' lengthAdjust='spacingAndGlyphs'>Regionalni i lokalni</text>
+<text x='126.39' y='120.53' text-anchor='end' style='font-size: 13.00px;fill: #142D32; font-family: "Arial";' textLength='46.27px' lengthAdjust='spacingAndGlyphs'>Zabavni</text>
+<text x='126.39' y='75.97' text-anchor='end' style='font-size: 13.00px;fill: #142D32; font-family: "Arial";' textLength='60.73px' lengthAdjust='spacingAndGlyphs'>Nacionalni</text>
+<text x='17.93' y='28.83' style='font-size: 18.00px; font-weight: bold;fill: #142D32; font-family: "Arial";' textLength='279.16px' lengthAdjust='spacingAndGlyphs'>Razlike među skupinama portala</text>
+<text x='17.93' y='252.92' style='font-size: 11.50px;fill: #385450; font-family: "Arial";' textLength='366.78px' lengthAdjust='spacingAndGlyphs'>Svaki članak jednako pridonosi udjelu naslova koji upućuju na nastavak.</text>
+<text x='17.93' y='269.48' style='font-size: 11.50px;fill: #385450; font-family: "Arial";' textLength='263.28px' lengthAdjust='spacingAndGlyphs'>Najveći je udio zabilježen na nacionalnim portalima.</text>
+<text x='17.93' y='286.04' style='font-size: 11.50px;fill: #385450; font-family: "Arial";' textLength='252.72px' lengthAdjust='spacingAndGlyphs'>F04.1   /   HR-7bae13c276   /   Tablica   F04.1.csv</text>
+</g>
+</g>
+</svg>

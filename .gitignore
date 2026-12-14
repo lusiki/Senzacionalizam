@@ -1,0 +1,16 @@
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+.venv/
+*.rds
+*.parquet
+*.duckdb*
+*.jsonl
+*.zip
+*.csv.gz
+*.sqlite*
+*.log
+*.tmp
+Thumbs.db

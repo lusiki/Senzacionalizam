@@ -1,0 +1,62 @@
+test,pass
+Prospective design SHA-256,TRUE
+Release fingerprint,TRUE
+Daily coverage,TRUE
+Web inventory,TRUE
+Retained article count,TRUE
+Editorial selection,TRUE
+topics article total,TRUE
+topics cue total,TRUE
+topic-years article total,TRUE
+topic-years cue total,TRUE
+monthly article total,TRUE
+monthly cue total,TRUE
+scope article total,TRUE
+scope cue total,TRUE
+matched-coverage article total,TRUE
+details article total,TRUE
+details-cue article total,TRUE
+web-monitor article total,TRUE
+annual cue rates,TRUE
+monthly cue rates,TRUE
+topics cue rates,TRUE
+scope cue rates,TRUE
+topic-years cue rates,TRUE
+longer cue rates,TRUE
+balanced cue rates,TRUE
+without-flagged cue rates,TRUE
+Published peer groups,TRUE
+Stable panel directions,TRUE
+Matched articles,TRUE
+Tighter matches,TRUE
+stories-topic group totals,TRUE
+stories-year group totals,TRUE
+stories-long group totals,TRUE
+Body terms,TRUE
+Literal expression pairs,TRUE
+Reading partition,TRUE
+Reading inventory,TRUE
+Archived pilot comparison,TRUE
+fb-linkage,TRUE
+any-linkage,TRUE
+Expanded links by year,TRUE
+Expanded link story ranks,TRUE
+F01.1 source values,TRUE
+F01.2 source values,TRUE
+F02.1 source values,TRUE
+F02.2 source values,TRUE
+F03.1 source values,TRUE
+F03.2 source values,TRUE
+F04.1 source values,TRUE
+F04.2 source values,TRUE
+Figure captions and versions,TRUE
+Figure coverage,TRUE
+F01.1 images and edition,TRUE
+F01.2 images and edition,TRUE
+F02.1 images and edition,TRUE
+F02.2 images and edition,TRUE
+F03.1 images and edition,TRUE
+F03.2 images and edition,TRUE
+F04.1 images and edition,TRUE
+F04.2 images and edition,TRUE
+No record or publisher identifiers in table headers,TRUE

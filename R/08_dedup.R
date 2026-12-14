@@ -1,0 +1,16 @@
+source("R/frame.R")
+z=connect(6)
+sql=paste0("SELECT * FROM read_csv_auto(",q(cp("work","x*.csv")),",header=true,columns={'row':'INTEGER',dt:'DATE',outlet:'VARCHAR',ts:'BIGINT',uk:'VARCHAR',good:'BOOLEAN',listing:'BOOLEAN',has_title:'BOOLEAN',has_text:'BOOLEAN'})")
+dbExecute(z,paste("create view coverage as",sql))
+x=dbGetQuery(z,paste0("select year(dt) as yr, count(*) as observed,sum(has_title) titled,sum(has_text) bodies,sum(listing) listing,sum(good) eligible,sum(good AND outlet<>",q(agency),") editorial FROM coverage GROUP BY yr ORDER BY yr"))
+print(x)
+fwrite(x[,setdiff(names(x),"eligible"),drop=FALSE],"tables/selection.csv")
+y=dbGetQuery(z,"select outlet,count(*) as observed, sum(good) eligible from coverage group by outlet order by outlet")
+fwrite(y,"tables/perimeter.csv")
+# group-by with an explicit date and time tie-breaker, then inside each batch by record key
+dbExecute(z,paste0("COPY (SELECT arg_min(\"row\",struct_pack(s:=ts,r:=\"row\")) AS id FROM coverage WHERE good AND outlet<>",q(agency)," GROUP BY uk) TO ",q(cp("keep.parquet"))," (FORMAT 'parquet')"))
+a=dbGetQuery(z,paste0("SELECT id FROM read_parquet(",q(cp("keep.parquet")),") ORDER BY id"))$id
+stopifnot(!anyDuplicated(a),!anyNA(a))
+saveRDS(split(a,a%/%1000000L),cp("kept.rds"),compress=FALSE)
+print(length(a))
+dbDisconnect(z,shutdown=T)

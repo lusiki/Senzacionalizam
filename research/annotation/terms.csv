@@ -1,0 +1,17 @@
+id,en,hr
+emotion,emotional intensification,pojačavanje emocija
+withhold,withholding a key fact,izostavljanje ključnog podatka
+exaggerate,exaggeration,preuveličavanje
+urgency,artificial urgency,neutemeljen poziv na hitno djelovanje
+certainty,unsupported certainty,neutemeljena sigurnost
+mismatch,headline–article discrepancy,nesklad naslova i teksta
+conflict,conflict amplification,pojačavanje dojma sukoba
+curiosity,curiosity appeal,poticanje znatiželje
+emphasis,typographic or verbal emphasis,grafičko ili jezično isticanje
+story_id,story group,skupina članaka o istoj vijesti
+validation,held-out validation set,izdvojeni uzorak za provjeru
+development,development set,uzorak za razvoj pravila
+agreement,agreement before adjudication,slaganje prije usuglašavanja
+precision,precision,preciznost
+recall,sensitivity,osjetljivost
+adjudication,adjudication of disagreements,rješavanje neslaganja
