@@ -1,0 +1,14 @@
+name,pattern
+evo,evo
+look,pogledajte|pogledaj|pogledajte kako|provjerite|doznajte|saznajte
+demonstrative,(?:ovaj|ova|ovo|ove|ovih|ovog|ovoga|ovoj|ovu|ovim) (?:grad[a-zčćžšđ]*|namirnic[a-zčćžšđ]*|proizvod[a-zčćžšđ]*|žen[a-zčćžšđ]*|muškar[a-zčćžšđ]*|mjesto|zemlj[a-zčćžšđ]*|razlog[a-zčćžšđ]*|stvar[a-zčćžšđ]*|hrvat[a-zčćžšđ]*|znak[a-zčćžšđ]*|ljudi|način[a-zčćžšđ]*|potez[a-zčćžšđ]*)|ovo je|ovo su|ovo morate
+affect,šok|šoka|šoku|šokant[a-zčćžšđ]*|dram[aueoi]|dramatič[a-zčćžšđ]*|užas[a-zčćžšđ]*|stravič[a-zčćžšđ]*|nevjerojat[a-zčćžšđ]*|strašn[a-zčćžšđ]*|jeziv[a-zčćžšđ]*|skandal[a-zčćžšđ]*|kaos[a-zčćžšđ]*|horor[a-zčćžšđ]*
+urgent,odmah|hitno|zadnji čas|posljednji trenutak|morate znati|ne čekajte
+extreme,nikad prije|nikad viđen[a-zčćžšđ]*|potpun[a-zčćžšđ]* kaos|povijesn[a-zčćžšđ]*|najveć[a-zčćžšđ]*|najgor[a-zčćžšđ]*|najbolj[a-zčćžšđ]*
+conflict,sukob[a-zčćžšđ]*|obračun[a-zčćžšđ]*|žestok[a-zčćžšđ]*|okršaj[a-zčćžšđ]*|uzvrati[a-zčćžšđ]*|prozva[a-zčćžšđ]*
+hedge,možda|navodno|vjerojatno|mogao|mogla|mogli|moglo|moguće|neslužbeno|sumnja se|pretpostavlja se
+place,zagreb[a-zčćžšđ]*|split[a-zčćžšđ]*|osijek[a-zčćžšđ]*|zadar|zadr[au]|dubrovnik[a-zčćžšđ]*|pula|puli|pulu|varaždin[a-zčćžšđ]*|šibenik[a-zčćžšđ]*|karlovac|karlovc[au]|istr[aeiu]|dalmacij[a-zčćžšđ]*|slavonij[a-zčćžšđ]*|kvarner[a-zčćžšđ]*|lik[aeiu]|jadran[a-zčćžšđ]*|gorsk[a-zčćžšđ]* kotar[a-zčćžšđ]*
+amount,[0-9]+ (?:milijun[a-z]* |tisuć[a-z]* )?(?:eura|euro|eur|kuna|kune|kn)
+clock,(?:[01]?[0-9]|2[0-3]) (?:sati|sata|sat)
+product,mlijek[a-z]*|sir|sira|meso|mesa|jaja|čokolad[a-z]*|riba|ribe|keks[a-z]*|salat[a-z]*|brašn[a-z]*|vodu|voda|piletin[a-z]*|kobasic[a-z]*|ulj[ae]|sladoled[a-z]*|igračk[a-z]*
+risk,simptom[a-z]*|rizik[a-z]*|nuspojav[a-z]*|opasnost[a-z]*|zaraz[a-z]*|smrtnost[a-z]*|komplikacij[a-z]*|upozorenj[a-z]*

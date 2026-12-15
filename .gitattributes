@@ -4,3 +4,5 @@
 *.woff2 binary
 *.pdf binary
 docs/research-plan/design.md -text
+*.zip binary
+papers/before-and-after-the-click/** -text

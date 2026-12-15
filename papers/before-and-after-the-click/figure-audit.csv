@@ -1,0 +1,4 @@
+fig_id,fields,verdict,fallback,is_trend
+F01.1,primary.csv standardised cue and no-cue cumulative headline and body percentages and gap from named pos cue outlet topic year,can_measure,,FALSE
+F01.2,forms-common.csv standardised headline and cumulative rates by exclusive phrase group in common cells from head named pos outlet topic year,can_measure,,FALSE
+F01.3,first-mention.csv body sample by topic and cue with headline and opening and later among retained body articles from primary.csv,can_measure,,FALSE

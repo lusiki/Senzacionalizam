@@ -78,7 +78,7 @@ def build(lang):
 </head><body>
 <a class="skip" href="#main">{t("Na sadržaj","Skip to content")}</a>
 <header><div class="wrap"><nav><a class="brand" href="{home}"><img width="30" height="30" alt="" src="assets/mark.svg">{name}</a>
-<div class="jump"><a href="#findings">{nav[0]}</a><a href="#reports">{nav[1]}</a><a href="#figures">{nav[2]}</a></div>
+<div class="jump"><a href="#findings">{nav[0]}</a><a href="#reports">{nav[1]}</a><a href="#figures">{nav[2]}</a><a href="#paper">{t('Rad','Paper')}</a></div>
 <div class="languages" aria-label="{t("Jezik","Language")}">
 <a lang="hr" href="index.html" {t('aria-current="page"','')}>HR</a>
 <a lang="en" href="en.html" {t('','aria-current="page"')}>EN</a></div></nav>
@@ -111,6 +111,16 @@ def build(lang):
 <div class="links"><a href="{GH}/tree/main/docs/tables">{t("Sve tablice","All tables")} ↗</a>
 <a href="validation/diary.csv">{t("Dnevnik prikupljanja","Collection diary")} ↓</a></div></div>
 <div aria-live="polite">{charts}</div></div></section>
+<div class="band"><section class="wrap" id="paper">
+<div class="kicker">04 &nbsp; / &nbsp; {t("Radna verzija članka","Working paper")} &nbsp; · &nbsp; v2</div>
+<h2 lang="en">Before and After the Click</h2>
+<p class="intro">{t("Kad u naslovu piše <i>evo koliko</i>, gdje se prvi put spominje iznos? Usporedili smo naslove i početke članaka o mirovinama, radu te porezima i naknadama.","When a headline promises <i>here’s how much</i>, where does the first amount appear? We compare headlines and openings in Croatian coverage of pensions, work, taxes and benefits.")}</p>
+<p class="period">Luka Sikic, Petra Palić, Ozren Kronja &nbsp; · &nbsp; {t("15. prosinca 2026.","15 December 2026")}</p>
+<div class="links"><a href="papers/before-and-after-the-click/working-paper.pdf">{t("Rad na engleskom","Read the paper")} · PDF ↗</a>
+<a href="{GH}/tree/main/papers/before-and-after-the-click">{t("Podaci i upute","Data and instructions")} ↗</a>
+<a href="papers/before-and-after-the-click/replication.zip">{t("Ponovite izračun","Replication package")} · ZIP ↓</a>
+<a href="papers/before-and-after-the-click/latex-source.zip">LaTeX · ZIP ↓</a></div>
+</section></div>
 </main><footer><div class="wrap"><div class="kicker">{name} &nbsp; / &nbsp; HR-7bae13c276</div>
 <p>{t("Neovisno istraživanje hrvatskih digitalnih medija. [M] označava mjerenje, a [I] tumačenje. Javno izdanje sadržava zbirne podatke. Za izvornu obradu potreban je zaseban pristup arhivi.","An independent study of Croatian digital media. [M] marks measurements and [I] interpretation. This edition shares aggregate data. Repeating the original extraction requires separate archive access.")}</p>
 <div class="links"><a href="{GH}">GitHub ↗</a><a href="{GH}/blob/main/REPRODUCE.md">{t("Provjera u R-u","Reproduce in R")} ↗</a>

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the working paper when using these materials."
+type: dataset
+title: "Before and After the Click: Where Monetary Amounts Appear in Croatian News — Replication materials"
+version: "2"
+date-released: 2026-12-15
+authors:
+  - family-names: Sikic
+    given-names: Luka
+    affiliation: Catholic University of Croatia
+  - family-names: Palić
+    given-names: Petra
+    affiliation: Catholic University of Croatia
+  - family-names: Kronja
+    given-names: Ozren
+    affiliation: HUDI
+url: https://github.com/lusiki/Senzacionalizam/tree/main/papers/before-and-after-the-click
+preferred-citation:
+  type: report
+  title: "Before and After the Click: Where Monetary Amounts Appear in Croatian News"
+  version: "2"
+  year: 2026
+  month: 12
+  authors:
+    - family-names: Sikic
+      given-names: Luka
+    - family-names: Palić
+      given-names: Petra
+    - family-names: Kronja
+      given-names: Ozren
+  url: https://lusiki.github.io/Senzacionalizam/papers/before-and-after-the-click/working-paper.pdf

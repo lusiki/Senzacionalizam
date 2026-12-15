@@ -1,0 +1,13 @@
+topic,pattern,detail
+recall,povlači se|povlače se|opoziv proizvoda|opozivaju|povlačenje proizvoda|opozvan[a-z]* proizvod[a-z]*|povlači s tržišta,product
+pensions,mirovin[a-z]*|umirovljen[a-z]*|hzmo,amount
+taxes,porez[a-z]*|doplat[a-z]*|socijaln[a-z]* naknad[a-z]*|subvencij[a-z]*,amount
+work,plaća|plaće|plaću|plaćama|minimalac|radnik[a-z]*|zaposlen[a-z]*|otkaz[a-z]*,amount
+weather,dhmz|meteoalarm|prognoza vremena|vremenska prognoza|nevrijeme|olujn[a-z]*|grmljavin[a-z]*|pljuskov[a-z]*|toplinski val|snježn[a-z]*,place
+traffic,hak|autocest[a-z]*|prometn[a-z]* nesreć[a-z]*|kolona vozila|obilaznic[a-z]*|zatvoren[a-z]* za promet,place
+health,liječnik[a-z]*|zdravlj[a-z]*|bolest[a-z]*|simptom[a-z]*|lijek[a-z]*|cjepiv[a-z]*|zaraz[a-z]*|koronavirus[a-z]*|covid|pacijent[a-z]*,risk
+safety,policij[a-z]*|požar[a-z]*|potres[a-z]*|vatrogas[a-z]*|evakuacij[a-z]*|poplav[a-z]*,place
+politics,sabor[a-z]*|premijer[a-z]*|vlada|vlade|izbori[a-z]*|hdz|sdp|ministar[a-z]*|plenković[a-z]*|milanović[a-z]*,hedge
+entertainment,pjevač[a-zčćžšđ]*|glum[a-zčćžšđ]*|estrad[a-z]*|reality|influencer[a-z]*|zvijezda|koncert[a-z]*|show|hollywood[a-z]*,place
+sport,utakmic[a-z]*|nogomet[a-zčćžšđ]*|hajduk[a-z]*|dinamo|liga|lige|prvenstv[a-z]*|trener[a-z]*|tenisač[a-z]*,place
+other,,place

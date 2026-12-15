@@ -1,0 +1,79 @@
+\section{How far can shared texts take the comparison?}
+% [M] graph.csv, pairs.csv
+A comparison within an outlet and year can still mix very different stories. We therefore ask a narrower question across outlets. When two highly similar texts contain one shared monetary value, which headline repeats it?
+
+Following work on news reuse \citep{nicholls,cage}, we construct the set of distinct consecutive five-word sequences in each cleaned body. A direct link requires different outlet groups, archive dates no more than two calendar days apart and a Jaccard score (intersection divided by union) of at least 0.90. The separate title field does not enter the score, although residual title words can remain in the body. The reconstructed graph has 1,315,951 links and 296,200 connected components with at least two articles. We also rebuild the graph at 0.95 and for identical cleaned strings.
+
+For the strict comparison we retain direct pairs with the same topic, opposite cue status and one distinct detected magnitude in each body, equal in currency and value. We omit ambiguous parses. Score a pair $+1$ if only the cue headline repeats the value, $-1$ if only the other headline does, and zero otherwise. We average scores within each contributing component, then average the components equally and multiply by 100. Indirect links determine component membership only.
+
+\begin{table}[!ht]
+\caption{Headline differences among directly linked articles.}
+\centering\small\label{tab:match}
+\tbl{lrrrrr}
+Comparison & Overlap & Pairs & Groups & Discordant groups & Gap (pp)\\\midrule
+\rows{tex/pairs.tex}
+\etbl
+\note{A discordant group contains a pair with different headline outcomes. The supplementary any-amount comparison requires an original dictionary hit in both bodies and permits different sums.}
+\end{table}
+
+At 90\% overlap, 65,035 pairs share a study topic and 6,496 of these differ in cue status. Just 399 pairs meet the strict monetary condition. These pairs involve 520 articles from 55 outlet groups. In 350 pairs neither title repeats the value. In 18 both do. The cue headline alone repeats it in 13 pairs, compared with 18 for the other headline alone. Only 19 of 146 groups contain a discordant pair.
+
+At 95\% the group-weighted sign reverses. Just seven groups are discordant, and the pair-weighted gap is zero. No identical-body pair meets the strict criteria. Dropping pairs involving one outlet at a time, keeping the original group labels, gives ranges of $-3.03$ to $-0.76$ points at 90\% overlap and $-1.19$ to $+3.74$ at 95\%. The broader comparison in Table~\ref{tab:match} has a larger negative gap, but it changes both the eligible texts and the outcome. It cannot settle the shared-value question.
+
+% [I]
+The evidence is therefore strongest for the distribution of monetary expressions across articles. The comparison closest to a choice between two headlines for the same figure is much weaker. Common templates and updates can produce high overlap, and archive order cannot establish which editor wrote or changed a headline.
+\clearpage
+
+\section{What does the headline tell a reader?}
+\subsection{Whether there is a figure and where to find it}
+% [M] first-mention.csv, components.csv
+Start again with a pension headline that gives no amount. In the fixed-weight comparison of pension coverage, 32.85\% of articles with cues contain a figure in the opening and 27.42\% give the first figure later. The remaining 39.73\% yield no match. Without a cue, the corresponding shares are 15.05\%, 19.60\% and 65.36\%. A search for a figure can fail for two different reasons. The available passage may be too short, or the article may contain no recognised monetary expression.
+
+Across the three topics the opening difference in Table~\ref{tab:silent} is 14.85 points. Equation~\eqref{eq:split} lets us ask how much of this gap reflects the presence of a figure anywhere. Within the population of headlines without an amount, the opening rate is the product of two shares. The first is the fraction with an amount in the body. The second is the fraction of those articles in which the first amount appears early.
+
+The first shares are 53.35\% and 32.59\%. The second are 51.70\% and 39.05\%. The midpoint calculation attributes 9.42 points to whether an amount appears anywhere and 5.44 points to when it appears. These terms sum to the gap before rounding. Here we standardise across all stories before selecting the headlines without amounts. In Table~\ref{tab:gain} we standardised among articles already known to contain an amount. This explains the slightly different early-mention rates.
+
+% [I]
+The two calculations tell a consistent story. When a body figure is guaranteed, most of the opening difference reflects its position. Among screened stories with no amount in the headline, the larger contribution comes from whether there is a figure to find.
+
+\subsection{What would a newsroom review catch?}
+% [M] review.csv
+Consider an editor looking for pieces in which the first monetary figure appears after word 100. Table~\ref{tab:review} counts every screened article once. The yield is higher among articles with cues. A late mention occurs in 22.37\% of these articles compared with 17.17\% of the others.
+
+Coverage tells a different story. An editor who checks all cue articles reviews 7.83\% of the archive's screened stories and finds 5,160 of 51,755 late mentions, or 9.97\%. That leaves 46,595 late mentions in articles without a listed cue.
+
+\begin{table}[!ht]
+\caption{First mention across all 294,479 screened articles, without weights.}
+\centering\small\label{tab:review}
+\tbl{lrrrrr}
+Headline type & Headline & Words 1--100 & Later & Absent & Total\\\midrule
+\rows{tex/review.tex}
+\etbl
+\note{Each article enters one column before the total. The headline takes precedence. Later means the first body amount starts after word 100 and no amount appears in the headline.}
+\end{table}
+
+% [I]
+A newsroom with access to article text can flag late mentions directly. An editor can then check whether an earlier figure would help, which payment it describes, who receives it and over what period. A late figure may be incidental. The count measures the reach of a review rule. It cannot establish fault.
+\clearpage
+
+\section{Discussion}
+\subsection{The cost of looking further}
+% [I]
+A reader may need to take an additional step to see a sum even when it is near the start of the story. This separates two potential costs. One is moving from a headline to the article. The other is searching within the article. A headline that asks “how much?” followed by an immediate answer could impose the first cost and very little of the second. A preview displaying the opening alongside the headline could remove even that first step.
+
+That distinction matters for media economics. The same arrangement could help a publisher attract visits, help an editor keep a complicated qualification next to a figure, or arise routinely when a short service announcement becomes a story. A concrete headline could also attract attention in its own right \citep{peters}. The comparison among similar bodies is the most direct check we have on the editorial explanation. Its small number of disagreements and change of sign give us little basis for choosing among these accounts.
+
+\subsection{What would count as an answer?}
+The pension example exposes a second problem. An editor can move an average increase into the headline and improve the measured position of the first amount. A reader who needs the increase for a particular pension category might gain nothing. Conversely, an opening that gives the relevant percentage and explains the calculation can be useful while producing no monetary match. A metric based only on the earliest figure would reward the first change and miss the second.
+
+% [M] Published evidence
+In an experiment on US political reporting, Trexler found differences in recall when the presentation of underlying information changed \citep{trexler}.
+% [I]
+This is a reason to take presentation seriously and to distinguish availability from learning. The present archive observes no exposure, clicks, attention, comprehension, trust or household decisions. It cannot establish that headline-only readers are less informed, or that a publisher benefits financially from moving a figure.
+
+\subsection{Scope of the evidence}
+The source frame is selective, some outlets share material and the retained cells favour settings with frequent use of cues. Counts refer to stored articles. A large outlet and a small one contribute according to the number of eligible records, irrespective of audience size. The text may include captions and summaries. The checks on currency and topic definitions show sensitivity to alternative rules. They supply no estimate of semantic accuracy. The period is pooled, so our comparisons cannot establish a change in Croatian journalism over time.
+
+\section{Conclusion}
+A headline can give little away about a sum and still be a useful clue that money will appear in the opening. The two observations become compatible once we distinguish which stories contain amounts from where those amounts occur. In this archive, work coverage accounts for the earliest reversal. The pattern at 100 words extends to pensions and is fragile for taxes and benefits. For a reader asking about next month's payment, the decisive question remains which figure the story supplies.
+\clearpage

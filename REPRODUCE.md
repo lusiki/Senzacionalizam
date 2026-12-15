@@ -2,6 +2,9 @@
 
 [Hrvatski](#hrvatski) · [English](#english) · [Ulazne datoteke / Input files](#inputs) · [HR-7bae13c276](docs/validation/version.yml)
 
+Za rad *Before and After the Click* otvorite [zasebne upute](papers/before-and-after-the-click/REPRODUCE.md).<br>
+For *Before and After the Click*, use the [working paper reproduction guide](papers/before-and-after-the-click/REPRODUCE.md) or [download the complete package](https://lusiki.github.io/Senzacionalizam/papers/before-and-after-the-click/replication.zip).
+
 ## Hrvatski
 
 **Iz javnih tablica možete ponovno izraditi grafikone i provjeriti zbirne izračune. Za ponovni izračun medijana na grafikonu F03.2 i ponderiranih prosjeka na grafikonu F04.2 potrebni su izvorni zapisi.** Za ponovno povezivanje članaka i objava potrebni su licencirani zapisi, popis izvora i pravila pridruživanja portala i stranica. Ti podaci ostaju izvan repozitorija.

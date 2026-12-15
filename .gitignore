@@ -9,6 +9,10 @@ __pycache__/
 *.duckdb*
 *.jsonl
 *.zip
+!docs/papers/before-and-after-the-click/replication.zip
+!docs/papers/before-and-after-the-click/latex-source.zip
+!papers/before-and-after-the-click/history/proposal.zip
+!papers/before-and-after-the-click/history/v1.zip
 *.csv.gz
 *.sqlite*
 *.log

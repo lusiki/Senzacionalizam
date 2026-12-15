@@ -1,0 +1,7 @@
+PASS  Design and protocol hashes. Analysis version HR-7bae13c276-M0f8a7bb4 
+PASS  Six topic rows, sample flow and 41 supported specifications.
+PASS  Weighted gaps in percentage points. H -6.19, B100 +9.69, C100 +7.65. Same cells, all articles, H +0.23.
+PASS  Parser transitions, pair accounting, direct pair means and matching sensitivity.
+PASS  All three figure tables, sample counts and versions.
+PASS  First mentions, both midpoint calculations, topic exclusions and editorial counts.
+Scope is aggregate consistency. Raw record and batch validation require authorised inputs.

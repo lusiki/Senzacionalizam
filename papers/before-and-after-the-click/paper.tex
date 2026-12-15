@@ -1,0 +1,74 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=14pt,headsep=12pt,footskip=24pt]{geometry}
+\usepackage{amsmath,newtxtext,newtxmath,microtype}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{graphicx,booktabs,caption,fancyhdr,xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\definecolor{link}{RGB}{19,73,102}
+\definecolor{slate}{RGB}{57,74,85}
+\usepackage[colorlinks=true,urlcolor=link,citecolor=link,linkcolor=link,pdfborder={0 0 0}]{hyperref}
+\hypersetup{pdftitle={Before and After the Click: Where Monetary Amounts Appear in Croatian News},pdfsubject={Working paper, version 2, December 2026},pdfauthor={Luka Sikic, Petra Palić, Ozren Kronja}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape\color{slate}Before and After the Click}
+\fancyhead[R]{\small\scshape\color{slate}Working paper, v2 \enspace / \enspace December 2026}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false,skip=5pt}
+\captionsetup[table]{position=top}
+\setlength{\parskip}{3.3pt}\setlength{\parindent}{1.2em}
+\setlength{\textfloatsep}{9pt}\setlength{\intextsep}{10pt}
+\renewcommand{\arraystretch}{1.09}
+\linespread{1.075}
+\raggedbottom
+\newcommand{\note}[1]{\par\vspace{2pt}{\footnotesize\raggedright\noindent\color{slate}#1\par}}
+\newcommand{\midhead}[1]{\par\medskip\noindent{\large\bfseries #1}\par\nobreak\smallskip\noindent\ignorespaces}
+\newcommand{\tbl}[1]{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}\toprule}
+\newcommand{\etbl}{\bottomrule\end{tabular*}}
+\makeatletter
+\newcommand{\rows}[1]{\@@input #1 }
+\makeatother
+\newcommand{\base}{\texttt{HR-7bae13c276}}
+\newcommand{\runid}{\texttt{HR-7bae13c276-M0f8a7bb4}}
+\newcommand{\evok}{\emph{evo koliko}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+\hrule height 1.15pt\vspace{11pt}
+{\LARGE\bfseries Before and After the Click\par}
+\vspace{4pt}
+{\Large\bfseries Where Monetary Amounts Appear in Croatian News\par}
+\vspace{10pt}\hrule height 0.6pt\vspace{11pt}
+{\large Luka Sikic\textsuperscript{1}\qquad Petra Palić\textsuperscript{1}\qquad Ozren Kronja\textsuperscript{2}\par}
+{\small\color{slate}\textsuperscript{1}\,Catholic University of Croatia\qquad \textsuperscript{2}\,HUDI\par}
+\vspace{5pt}
+{\scshape Working paper, version 2}\quad $\cdot$ \quad 15 December 2026
+\end{center}
+\vspace{3pt}
+\begin{abstract}
+\noindent
+% [M] primary.csv, denominator.csv, first-mention.csv, omit-topic.csv, pairs.csv
+How much more does the opening of a news story tell us than its headline? We locate monetary expressions in 294,479 Croatian articles on pensions, work, taxes and benefits from 2022 to 2026. Of 105,978 articles with a body amount, 78,211 permit comparisons within outlet, topic and year. After standardisation, headlines with forward-reference cues mention an amount 6.19 percentage points less often than those without. Including the first 100 body words reverses the gap to $+7.65$ points. Work coverage drives the reversal at 25 words. The 100-word reversal survives its exclusion. Across all 216,755 screened stories in the same 522 cells with the same weights, the headline gap is only $+0.23$ points. When the headline gives no amount, the opening supplies one in 27.58\% of articles with cues and 12.73\% without. Much of that difference reflects which stories contain a figure anywhere. In closely matched reports with one shared value, the sign of the headline difference depends on the similarity threshold.
+% [I]
+We observe text placement. Clicks, reader understanding and editorial intent remain unobserved.
+\end{abstract}
+
+\noindent\textbf{Keywords}\quad news headlines, forward reference, attention, numerical information, Croatia
+
+\section{Introduction}
+% [I]
+For a pensioner reading about an increase, the natural question is how much more will arrive next month. The Croatian phrase \evok{} (“here's how much”) makes a direct appeal to that question. A headline can use it without giving a sum. The first line below the headline might give the monthly increase, name the entire programme's annual cost, or give no figure at all. A study of headlines alone would treat all three cases alike.
+
+The difference matters whenever a headline circulates separately from its article. Someone scanning a list of headlines can learn that a payment will change. Someone opening a story may immediately encounter an amount. Even then, the difference between a monthly payment and an annual budget determines whether the figure is useful. We can trace the first appearance of money in the text. Deciding whether it answers a household's question requires a separate judgement.
+
+We ask two questions that a publisher and a reader might approach from opposite directions. Given an article containing a monetary amount, how much of the article must be available before a figure appears? Given a headline with no amount, how often does the next passage supply one? The second question includes stories in which a monetary figure never appears. That difference in starting points changes what the headline can tell us.
+
+\clearpage
+\input{tex/framework}
+\input{tex/design}
+\input{tex/results}
+\input{tex/interpretation}
+\input{tex/appendix}
+\input{tex/references}
+\end{document}

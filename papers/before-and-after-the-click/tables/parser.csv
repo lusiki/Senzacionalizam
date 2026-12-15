@@ -1,0 +1,3 @@
+cue,n,prefix_removed,base,revised,old_only,new_only,ambiguous,single,multiple,exact_cue
+FALSE,271408,271390,93437,97545,165,4273,12555,29975,55205,0
+TRUE,23071,23064,12541,12907,27,393,2571,2252,8116,2366

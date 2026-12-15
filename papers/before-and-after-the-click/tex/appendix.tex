@@ -1,0 +1,54 @@
+\appendix
+\section{Robustness and coverage}\label{app:robust}
+% [M] primary.csv, secondary.csv, group-weight.csv
+The original article-weighted gaps among 105,978 articles with body amounts are $-5.66$ points in the headline and $+8.72$ by word 100. Restricting to the 78,211 articles in common cells, before applying common weights, gives $-5.72$ and $+8.70$ points. With the primary weights these become $-6.19$ and $+7.65$. Equal total weight for each outlet, retaining its internal cell mix, gives $-7.05$ and $+5.25$.
+
+\begin{table}[!ht]
+\caption{Sensitivity to eligibility, dates, repeated coverage, length and topic assignment.}
+\small\centering
+\tbl{lrrrrr}
+Comparison & Articles & Cells & Headline & Body by 100 & Either\\\midrule
+\rows{tex/checks.tex}
+\midrule
+\rows{tex/years.tex}
+\etbl
+\note{Each row shows the number of eligible articles after requiring overlap, then cells and three cue-minus-no-cue gaps in percentage points. Each specification rebuilds its own support. The minimum per cue status is five unless indicated.}
+\end{table}
+
+The stable panel comprises the 99 outlet groups with at least 100 articles in every observed year before topic selection. The calendar restriction ends each year on 29 November. Source validation flagged seven days in 2022, listed in the analysis code. April 2024 had unusually high archive volume. Omitting these dates separately has little effect. No break date is estimated.
+
+For the repeated-coverage check, each connected component at 90\% overlap contributes a total weight of one across its eligible members before the cell restriction. Unlinked articles receive unit weight. Eligibility still depends on article counts. Rates and common weights then use the fractional weights.
+
+The original topic rule includes headline text. Reassigning topics from the first 350 cleaned body characters alone, then from the entire cleaned body, retains the direction of both main contrasts. Relative to the original screen the whole-body rule adds 672,045 articles and loses 9,547.
+% [I]
+Some additional matches may be incidental mentions.
+
+% [M]
+In the 50--149 word comparison only 40.82\% of cue articles and 19.62\% of the others remain. Its first-quarter body gap is $-4.81$ points. The ordering is less general for relative than for fixed text positions.
+\clearpage
+
+\section{Measurement checks and reproducibility}\label{app:money}
+% [M] parser.csv, secondary.csv
+The alternative rule preserves currency symbols, decimal commas, grouped thousands and scale words. It normalises recognised magnitudes within currency, without conversion. It detects a body amount in 110,452 articles, adding 4,666 and dropping 192 relative to the original rule. Common support then retains 81,587. The original clean-text hashes cannot verify exact punctuation in this supplementary analysis.
+
+\begin{table}[!ht]
+\caption{Alternative monetary expressions and narrower headline constructions.}
+\small\centering
+\tbl{lrrrrr}
+Comparison & Articles & Cells & Headline & Body by 100 & Either\\\midrule
+\rows{tex/money.tex}
+\midrule
+\rows{tex/phrases.tex}
+\etbl
+\note{Differences are in percentage points. The first nine rows use the revised parser. The last three use the original dictionary and compare each mutually exclusive type with no cue on its own support.}
+\end{table}
+
+For strict comparisons we set aside 15,126 articles with at least one ambiguity flag in the title or body, including possible signs, ranges or ambiguous separators. The parser cannot resolve every range, rounding convention or missing currency. For the repetition outcomes, a headline must include the first detected body magnitude and currency. An exact numerical match can refer to a different payment. Among single-value articles the relative first-quarter gap is close to zero ($-0.10$ points) even though the absolute 100-word gap is positive.
+
+A matching title prefix was removed from 294,454 of 294,479 screened articles. The rest supply no cells meeting both minima. Appendix~\ref{app:robust} shows how leaving the duplicate title in the body changes the results.
+
+\midhead{Study history and access}
+The original report supplied the 100-word cutoff. We knew the aggregate reversal before specifying the primary comparison in a dated protocol and rebuilding the archive. We added the fixed-weight denominator analysis and four-way comparison after seeing the primary results. Version 2 derives first mentions, the two opening decompositions, topic exclusions and the newsroom review from existing aggregates. All analyses are exploratory.
+
+The companion files provide R code, the protocol and amendments, open aggregate tables, figure inputs and the LaTeX source. The upstream release is \base{} and the analysis record is \runid{}. Reconstructing rows requires authorised access to the existing daily files, original source mappings, tie decisions and batch hashes. Licensed texts and identifying records are excluded. No new data collection or reader experiment was undertaken.
+\clearpage

@@ -1,0 +1,9 @@
+# Analysis record • 15 December 2026
+
+Standalone follow-up to the 15 December proposal in ../amount-placement. Before new article measures, retain that proposal as the primary design. The existing aggregate comparisons, topic contrasts, weather comparison and bounds have been seen. The earlier exploratory report and the later alternative definitions do not constitute a holdout.
+
+Use only the existing archive, mappings, selection ties, batch hashes and study rules. The original working batches are absent. Rebuild the website series in an isolated temporary directory, preserve unnormalised strings for the original three topic screens for currency checks, and reconcile the released 359 hashes and six rows before estimating anything new. No external records, live retrieval or human or automated labels. Use an internal derivative identifier even on a full match. Only aggregate outputs leave temporary processing.
+
+Primary outcome pair is H and C(100) conditional on a detected amount in the body. Estimate B(100) separately. As in the proposal use common outlet × topic × year cells, at least five per arm, pooled counts for weights. Retain the null, composition and sensitivity branches in the proposal. Show other cutoffs, article length, leave-one-out, equal outlet weights, alternative topic assignments, specific constructions, raw currency, no prefix removal, article group and matched headline checks when eligible. Freeze this record and the proposal hash before extraction. No change to book files or public study.
+
+Extra operational rules. Use the existing exact text-overlap implementation with a two-day overlap across batches, then intersect retained URLs. Treat single unique money values as equality of numeric value and currency (no conversions), exclude ambiguous separators. Use aggregate reporting only. No causal inference or significance screen.

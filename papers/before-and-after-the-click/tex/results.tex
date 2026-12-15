@@ -1,0 +1,147 @@
+\section{Results}
+\subsection{The headline and the opening give different rankings}
+% [M] primary.csv
+With common weights, an amount appears in 13.22\% of cue headlines and 19.42\% of the others. Including the first 100 words raises those shares to 58.42\% and 50.77\% (Table~\ref{tab:core}). Articles with a first mention in the opening add 45.20 percentage points in the cue group and 31.36 in the comparison group. Their 13.84-point difference more than offsets the headline deficit.
+
+\begin{table}[!ht]
+\caption{Monetary expressions among articles with an amount in the body.}
+\label{tab:core}
+\centering\small
+\tbl{lrrrr}
+Location & Cue (\%) & No cue (\%) & Gap (pp) & Omit one outlet (pp)\\\midrule
+\rows{tex/core.tex}
+\etbl
+\note{The opening consists of the first 100 body words. The last column gives the minimum and maximum gaps after excluding each outlet group in turn. Gaps use unrounded shares.}
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.98\linewidth]{figures/F01.1-en.pdf}
+\input{tex/F01.1.tex}\label{fig:gap}
+\end{figure}
+
+% [M]
+At the first tested cutoff, 25 words, the cumulative shares are already 30.07\% and 29.04\% (Figure~\ref{fig:gap}). The contrast reaches $+8.46$ points at 150 words and narrows to $+7.39$ at 200. Because every eligible article contains an amount somewhere in the body, the cumulative gap must eventually converge to zero. The sequence identifies neither a unique crossing word nor a measure of reading time.
+
+% [M] flow.csv, reconciliation.csv
+The earlier report tabulated body positions only when the headline contained no amount. For the other articles, assigning every unknown position in one group to the opening and every unknown position in the other group to later text gave bounds of $-4.62$ to $+27.72$ points for the unadjusted body gap. Both directions were possible.
+
+The recovered positions show that 1,390 of 1,673 cue articles with amounts in both fields also have an amount by body word 100, as do 14,284 of 17,749 others. Across all 105,978 articles with body amounts the unadjusted body gap is $+10.17$ points. With common weights it is $+9.69$ points. The direction holds at all five absolute cutoffs. Using the first quarter of each body gives $+8.24$ points overall.
+\clearpage
+
+
+\subsection{Could the opening simply have more to add?}\label{sec:increment}
+% [I]
+If a headline gives an amount, the opening cannot introduce the first one. That gives the cue group more opportunities to gain, even if the remaining stories in both groups are equally likely to supply a figure early. How much of the observed gain follows from that difference alone?
+
+% [M] first-mention.csv and components.csv
+Among articles with a body amount, let $s_g$ be the share with no headline amount in group $g$. Let $f_g(k)$ be the fraction of these articles whose first body amount starts by word $k$. We use the weighted totals defined in Section~\ref{sec:design}. The share newly covered by including the opening is $s_g f_g(k)$. Writing $\delta$ for the cue group minus the comparison group and bars for the simple mean across the two groups gives the exact identity
+\begin{equation}
+ \delta(sf)=\bar f\,\delta s+\bar s\,\delta f.
+ \label{eq:split}
+\end{equation}
+The first term compares the shares eligible to gain at the mean early-mention rate. The second compares the early-mention rates at the mean eligible share. Using the two means gives neither group priority as a reference. We report both terms in percentage points.
+
+\begin{table}[!ht]
+\caption{Why first mentions in the opening are more common in articles with cues.}
+\centering\small\label{tab:gain}
+\tbl{lrrrrr}
+& \multicolumn{2}{c}{Early mention (\%)} & \multicolumn{3}{c}{Difference in new mentions (pp)}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-6}
+Body words & Cue & No cue & Eligibility & Position & Total\\\midrule
+\rows{tex/increments.tex}
+\etbl
+\note{Early mention is conditional on no headline amount among articles containing a body amount. The last three columns use all 78,211 articles in the primary comparison. Eligibility and position are the two terms in equation~\eqref{eq:split}. Each row starts at the headline.}
+\end{table}
+
+At word 100, the two eligible shares are 86.78\% and 80.58\%. Among those eligible, 52.08\% of cue articles and 38.91\% of the others supply a figure in the opening. Of the 13.84-point difference in new mentions, 2.82 points come from eligibility and 11.02 from the difference in position. In the pooled comparison, the position term is larger at all five cutoffs.
+
+\midhead{A check on stories with many amounts}
+The same arithmetic applies to the stricter sample of 12,622 articles with a single distinct, unambiguous monetary value in the body. The additional opening share differs by 8.27 points, of which 7.17 come from position. In this sample the opening supplies an amount in 39.20\% of cue articles with no headline amount, compared with 30.92\% of their counterparts.
+
+% [I]
+Multiple figures can make early detection easier. The single-value result limits that explanation, although the same value can recur. Both terms describe the published mix of articles. Neither measures what would happen if an editor changed a headline.
+\clearpage
+
+\subsection{Why the denominator changes the headline comparison}
+% [M] denominator.csv, primary.csv
+A reader may encounter a headline without knowing whether the article contains an amount. Across all 294,479 screened articles, the unadjusted headline shares are 7.59\% with a cue and 6.75\% without one. Repeating the standardisation in the broader population yields 677 eligible cells and a gap of $+0.24$ points. Giving each outlet equal weight changes that small difference to $-0.20$ points.
+
+Table~\ref{tab:selection} holds the original 522 cells and their weights fixed. It includes all 216,755 screened articles in those cells.
+
+\begin{table}[!ht]
+\caption{Changing the denominator with the same 522 cells and weights.}
+\label{tab:selection}\centering\small
+\tbl{llrrr}
+Location & Denominator & Cue (\%) & No cue (\%) & Gap (pp)\\\midrule
+\rows{tex/decomp.tex}
+\etbl
+\note{All denotes every screened article in the retained cells. Body amount restricts the same cells to the 78,211 articles with a monetary expression in the body. Opening denotes words 1 through 100.}
+\end{table}
+
+Within a cell, let $p$ be the body-amount share, $q$ the headline share conditional on a body amount, and $r$ the share with a headline amount alone. The overall headline share is $pq+r$. With $\delta$ denoting a cue-minus-no-cue difference and bars the mean of the two rates, the following identity holds within each cell.
+\begin{equation}
+ \delta(pq+r)=\bar q\,\delta p+\bar p\,\delta q+\delta r.
+\end{equation}
+Applying the same weights across cells gives contributions of $+3.12$, $-2.96$ and $+0.07$ percentage points respectively. The higher frequency of body amounts in articles with cues more than offsets their lower conditional headline rate. Headline-only amounts make a small further contribution.
+
+\midhead{What follows a headline without an amount?}
+% [M] first-mention.csv
+Table~\ref{tab:silent} retains stories in which a monetary expression never appears.
+
+\begin{table}[!ht]
+\caption{First monetary mention when the headline gives no amount.}
+\centering\small\label{tab:silent}
+\tbl{llrrr}
+Comparison & Headline & Words 1--100 (\%) & Later (\%) & None (\%)\\\midrule
+\rows{tex/silent.tex}
+\etbl
+\note{Rows sum to 100\% apart from rounding. The first pair uses the original 522 cells. The second uses the 677 cells selected on all screened stories. The final pair counts the 274,397 headlines with no amount in the full sample.}
+\end{table}
+
+First mentions are more frequent both early and late in articles with a cue. The share with no amount is correspondingly smaller. Under fixed weights, 46.65\% of cue articles with no headline amount still yield no match anywhere.
+\clearpage
+
+\subsection{What does \evok{} signal?}
+% [M] forms-common.csv, secondary.csv
+The phrase in our opening example raises a quantitative question more directly than many expressions in the dictionary. To separate these uses, we assign headlines to four mutually exclusive groups in order of precedence. We first identify the adjacent words \evok{}, then remaining uses of \emph{evo}, then other listed cues, and finally headlines without a cue. Word adjacency is assessed after normalisation.
+
+In the main topic screens, 2,366 headlines contain \evok{}. Of these, 1,969 have a body amount. Comparing this phrase alone with no cue leaves 1,214 such articles and 31,493 controls in 124 cells. The headline difference is $-14.24$ points and the cumulative difference at 100 words is $+13.71$ points. Only 33.71\% of the eligible controls survive this narrower comparison.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.98\linewidth]{figures/F01.2-en.pdf}
+\input{tex/F01.2.tex}\label{fig:forms}
+\end{figure}
+
+For a direct comparison across all four forms, we additionally require at least five articles of each form within a cell. We use the pooled counts across the four forms as weights. This exploratory restriction leaves 109 cells and 23 outlet groups. It retains 1,116 articles with \evok{}, 2,731 with another use of \emph{evo}, 2,107 with other cues and 30,076 without cues.
+
+Under these common weights, only 5.71\% of the \evok{} headlines mention an amount, against 19.84\% without a cue. By word 100 the respective cumulative rates are 66.45\% and 52.57\%. Looking only at the first 100 body words gives 65.04\% and 47.31\%, respectively. Other uses of \emph{evo} yield a much smaller headline difference. Among headlines giving no sum, the first 100 words contain one in 64.42\% of articles with \evok{} and 40.83\% without a cue. Both of these rates condition on an amount occurring somewhere in the body. They answer a different question from Table~\ref{tab:silent}.
+
+% [I]
+The phrase can introduce a count, a percentage or a duration. The restriction to articles containing money in the body makes a monetary interpretation plausible in some contexts, but it does not identify what the phrase refers to. A first monetary mention can be unrelated to the quantity the headline invites a reader to discover.
+\clearpage
+\subsection{How early does the comparison change by topic?}
+% [M] primary.csv, first-mention.csv, omit-topic.csv
+The pooled difference is already positive at 25 words. Only work coverage has a positive difference that early. It accounts for 43,201 of the 78,211 articles in the comparison. Without work coverage, the gap remains negative at 25 words, approaches zero at 50 and is positive by 100.
+
+\begin{table}[!ht]
+\caption{Headline and cumulative differences at selected body lengths by topic.}
+\centering\small\label{tab:topic}
+\tbl{lrrrrrr}
+Topic & Articles & Headline & 25 & 50 & 100 & 200\\\midrule
+\rows{tex/topic.tex}
+\etbl
+\note{Entries from the third column onwards are percentage-point differences. Each numbered column includes the headline. Excluding work reweights the remaining 327 cells in proportion to their original counts.}
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.98\linewidth]{figures/F01.3-en.pdf}
+\input{tex/F01.3.tex}\label{fig:topic}
+\end{figure}
+
+For pensions the first 100 words introduce a figure in 46.63\% of cue articles and 34.44\% of the rest. The 12.19-point difference outweighs the 5.24-point headline deficit. This is the closest topic comparison to the pension example. The same rule could count the cost of a programme or a payment to an individual.
+
+For taxes and benefits the opening adds 8.92 points more in the cue group, barely offsetting the 8.21-point headline deficit. The resulting gap of $+0.70$ ranges from $-0.13$ to $+1.01$ when individual outlets are omitted. Giving each outlet equal weight changes it to $-3.55$. Even at 200 words the equal-outlet comparison is negative ($-0.79$). A general claim about rapid disclosure would miss this case.
+\clearpage

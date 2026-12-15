@@ -10,6 +10,16 @@ How do headlines change when different publishers run nearly identical stories?
 
 **[Istražite grafikone](https://lusiki.github.io/Senzacionalizam/#figures) · [Explore the figures](https://lusiki.github.io/Senzacionalizam/en.html#figures)**
 
+## Radna verzija članka · Working paper
+
+**[Before and After the Click](papers/before-and-after-the-click) · Where Monetary Amounts Appear in Croatian News**<br>
+Luka Sikic, Petra Palić, Ozren Kronja · 15. prosinca 2026. · 15 December 2026 · v2
+
+Kad u naslovu piše *evo koliko*, gdje se prvi put spominje iznos?<br>
+When a headline promises “here’s how much”, where does the first amount appear?
+
+[Rad · Paper (PDF)](docs/papers/before-and-after-the-click/working-paper.pdf) · [Ponovite izračun · Reproduce](papers/before-and-after-the-click/REPRODUCE.md) · [R, tablice i grafikoni · Replication ZIP](https://lusiki.github.io/Senzacionalizam/papers/before-and-after-the-click/replication.zip) · [LaTeX](https://lusiki.github.io/Senzacionalizam/papers/before-and-after-the-click/latex-source.zip) · [Prethodne verzije · History](papers/before-and-after-the-click/history)
+
 ## Nalazi · Findings
 
 **[M]** U 7.727.248 članaka sa 120 portala i skupina domena tražili smo izraze poput *evo* i *pogledajte*. Udio naslova s barem jednim takvim izrazom porastao je s **5,37 % u 2022. na 7,48 % u dijelu 2026. do 29. studenoga**. Gotovo cijeli porast dolazi iz skupine članaka za koje na drugom portalu nismo pronašli dovoljno sličan tekst.

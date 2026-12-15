@@ -1,0 +1,52 @@
+\section{Archive and sample}
+% [M] Archive release and reconciliation.csv
+The independent study \emph{Same story, different headline} \citep{archive} selected 120 editorial outlet groups in the Determ archive. Its web series covers 1 January 2022 through 29 November 2026. We reconstructed the series from 1,794 existing daily files, applying the original host mappings, tie decisions and exclusions. We excluded the agency comparator and specified listing pages, required at least ten normalised headline characters and 50 cleaned body words, and kept the earliest usable capture per normalised URL. Each retained URL counts once.
+
+All 359 batch hashes matched the original release, covering 7,727,248 retained articles. The hashes verify the cleaned evidence and associated fields used by the earlier study. They do not authenticate every punctuation mark in the original strings. The source frame was purposive. An outlet group identifies a mapped collection of domains and may span several publications. The archive provides neither sampling probabilities nor a complete record of the Croatian news market.
+
+An ordered dictionary applied to the headline and first 350 cleaned body characters assigns the first matching topic. The sequence begins with product recalls, then pensions, taxes and benefits, and finally work. We retain the last three categories. The rules include pension and retiree terms, tax and subsidy terms, and words for pay, workers and dismissal. A story about taxing pensions can therefore enter the pensions screen. A word with another sense can also enter. These are keyword screens. The resulting 294,479 articles form the broader study population. The original report tabulated amounts missing from the headline and, within those cases, their positions in the body. This study recovers body positions for articles with headline amounts as well. That makes it possible to measure the opening independently of the headline.
+
+\subsection{Identifying cues and amounts}
+% [M] rules, flow.csv
+We lowercase text, preserve letters and digits, replace other characters with spaces and remove one exact normalised title prefix from the body. A word is a token in that representation. A headline has a cue if it contains \emph{evo}, an invitation such as \emph{pogledajte} (“look”) or \emph{provjerite} (“check”), or a listed demonstrative construction. For example, the demonstrative rule includes \emph{ovo je} (“this is”). We use the existing dictionary unchanged. These expressions have ordinary uses as well as forward-referring ones. We make no categorical assignment of clickbait.
+
+The original amount rule looks for digits followed by a listed euro or kuna form, allowing certain words for thousands or millions. Percentages alone do not count. We count the start of the first matching expression. A match can extend past a cutoff. Punctuation stripping can lose a euro symbol or leave only a decimal fragment adjacent to the currency. Appendix~\ref{app:money} tests a second rule on the original strings.
+
+\begin{table}[!ht]
+\caption{Location of monetary expressions in all three topic screens.}
+\label{tab:flow}
+\small\centering
+\tbl{lrrrrr}
+Headline & Both fields & Body only & Headline only & Neither & Total\\\midrule
+\rows{tex/flow.tex}
+\etbl
+\note{Unweighted article counts. Both fields can contain different amounts. The primary population consists of the first two numeric columns.}
+\end{table}
+
+
+\clearpage
+\section{How far into the text?}\label{sec:design}
+\subsection{Three outcomes for the same article}
+Let $H$ indicate any detected headline amount and let $B_k$ indicate that the first body amount starts by word $k$. Define $C_k=\max(H,B_k)$. A story with a figure in both places counts once in $C_k$. For an article shorter than $k$ the entire body is in scope. The main comparison conditions on a body amount somewhere in the article. Its 105,978 articles include 12,541 with a cue and 93,437 without one.
+
+We use 100 words to match the earlier report. We also evaluate 25, 50, 150 and 200 words and the first quarter of the body, defined by a first match at or before one quarter of its word count. These boundaries measure text position. No reading time or screen size is assumed.
+
+The additional share found by including the opening is $C_k-H=(1-H)B_k$. This counts a first mention once, even if a story gives several sums. A story with a headline figure followed by a different figure in the opening counts in both $H$ and $B_k$, and contributes zero to the additional share. We use both outcomes because a larger gain from the opening could simply reflect more opportunities to add a first mention.
+
+\subsection{Comparing like publishing settings}
+Each cell $s$ is an outlet group, topic and calendar year. Retain cells with at least five eligible articles of each cue status. If $n_{gs}$ and $\bar Y_{gs}$ are the count and share for status $g$ in cell $s$, with $g=1$ denoting a cue, the percentage-point contrast for outcome $Y$ is
+\begin{equation}
+ \Delta(Y)=100\sum_s w_s(\bar Y_{1s}-\bar Y_{0s}),\qquad
+ w_s=\frac{n_{1s}+n_{0s}}{\sum_j(n_{1j}+n_{0j})}.
+ \label{eq:weights}
+\end{equation}
+The same 522 cells from 72 outlet groups enter all primary outcomes. They retain 11,524 cue articles (91.89\%) and 66,687 others (71.37\%). The comparison therefore describes 78,211 articles with overlap in publishing practices. We use omission ranges and alternative weights to describe sensitivity to composition. These are descriptive contrasts in a bounded archive. No independent sampling of articles is assumed.
+
+\subsection{Changing the starting population}
+For the comparison facing someone with only a headline, we restore articles without a body amount in those same cells. We keep the original weights. This leaves 216,755 articles before restricting to headlines without an amount. For a second specification we let the larger population determine the cells and weights. Finally, we count directly across all screened articles.
+
+When conditioning on a headline with no amount, we divide the standardised share of articles that first mention money in the opening by the standardised share without a headline amount. This is a ratio of two weighted totals. After conditioning, the two groups can have different cell compositions. We report the calculation separately from the original within-cell comparison.
+
+% [I]
+These choices answer different questions. Holding the weights fixed isolates the change in eligibility. Rebuilding the weights shows how the comparison looks in a wider set of publications. Counting every article once gives the workload for a review of this archive.
+\clearpage

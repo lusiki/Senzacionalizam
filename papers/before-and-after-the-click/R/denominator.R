@@ -1,0 +1,22 @@
+source("R/setup.R",encoding="UTF-8")
+source("R/estimate.R",encoding="UTF-8")
+d=features(getbase())
+s=d[,.(n=.N,b=sum(body),h=sum(headline),both=sum(both),early=sum(body100),any100=sum(either100),only=sum(only_title)),by=.(outlet,topic,year,cue)]
+s=merge(s[cue==TRUE],s[cue==FALSE],by=c("outlet","topic","year"),suffixes=c(".y",".n"))[b.y>=5&b.n>=5]
+stopifnot(nrow(s)==522)
+alltabs=rbindlist(lapply(c("all",topics),function(k){
+ a=if(k=="all") s else s[topic==k]
+ w=(a$b.y+a$b.n)/sum(a$b.y+a$b.n)
+ rows=function(x,y){c(cue_pct=100*sum(x*w),other_pct=100*sum(y*w),gap=100*sum(w*(x-y)))}
+ m=with(a,rbind(H_screened=rows(h.y/n.y,h.n/n.n),B_screened=rows(early.y/n.y,early.n/n.n),
+      C_screened=rows(any100.y/n.y,any100.n/n.n),body_share=rows(b.y/n.y,b.n/n.n),
+      H_conditional=rows(both.y/b.y,both.n/b.n),B_conditional=rows(early.y/b.y,early.n/b.n),
+      C_conditional=rows((any100.y-only.y)/b.y,(any100.n-only.n)/b.n),title_alone=rows(only.y/n.y,only.n/n.n)))
+ parts=with(a,c(body_composition=100*sum(w*(b.y/n.y-b.n/n.n)*(both.y/b.y+both.n/b.n)/2),
+   conditional_headline=100*sum(w*(both.y/b.y-both.n/b.n)*(b.y/n.y+b.n/n.n)/2),title_alone=m["title_alone","gap"]))
+ stopifnot(abs(sum(parts)-m["H_screened","gap"])<1e-8)
+ rbind(data.table(topic=k,cells=nrow(a),articles=sum(a$n.y+a$n.n),outcome=rownames(m),m),
+      data.table(topic=k,cells=nrow(a),articles=sum(a$n.y+a$n.n),outcome=paste0("part_",names(parts)),cue_pct=NA_real_,other_pct=NA_real_,gap=unname(parts)))
+}))
+fwrite(alltabs,"tables/denominator.csv",eol="\n",na="NA")
+print(alltabs[topic=="all"])
